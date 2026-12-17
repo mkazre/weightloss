@@ -48,7 +48,7 @@ class BulkPricingAndBundles extends Migration
             'bundle_min_items'       => '3',
             'bundle_max_lines'       => '20',
             'bundle_stack_volume'    => '0',
-            'bundle_headline'        => 'Build your own cleaning package',
+            'bundle_headline'        => 'Build your own wellness bundle',
             'bundle_tiers'           => json_encode([
                 ['min_items' => 3, 'percent' => 5],
                 ['min_items' => 5, 'percent' => 10],

@@ -33,7 +33,7 @@ class Mailer
         try {
             $email = service('email');
             $email->clear(true);
-            $email->setFrom(setting('store_email_from', config('Email')->fromEmail ?: 'no-reply@versatileproducts.co.za'), setting('store_name', 'Versatile Products'));
+            $email->setFrom(setting('store_email_from', config('Email')->fromEmail ?: 'no-reply@example.co.za'), setting('store_name', 'Weightloss Store'));
             $email->setTo($to);
             if ($replyTo) {
                 $email->setReplyTo($replyTo);
@@ -54,6 +54,6 @@ class Mailer
 
     public static function admin(string $subject, string $template, array $data = [], ?string $replyTo = null): bool
     {
-        return self::send(setting('admin_notify_email', setting('store_email', 'sales@versatileproducts.co.za')), $subject, $template, $data, $replyTo);
+        return self::send(setting('admin_notify_email', setting('store_email', 'sales@example.co.za')), $subject, $template, $data, $replyTo);
     }
 }

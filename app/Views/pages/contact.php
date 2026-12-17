@@ -4,7 +4,7 @@
   <div class="page-head">
     <?= view('partials/crumbs', ['items' => ['Contact' => null]]) ?>
     <h1>Get in touch</h1>
-    <p>Tell us what your site needs and we'll follow up with product and pricing recommendations — usually within one business day.</p>
+    <p>Ask about a product or an order and we'll reply by email. We can't give medical advice, so please speak to a healthcare professional about dosing or suitability.</p>
   </div>
   <div class="grid grid-2" style="gap:40px;align-items:start">
     <div>

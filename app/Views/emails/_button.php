@@ -1,1 +1,1 @@
-<p style="margin:24px 0"><a href="<?= esc($url, 'attr') ?>" style="background:#1B4D3E;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:600;display:inline-block"><?= esc($label) ?></a></p>
+<p style="margin:24px 0"><a href="<?= esc($url, 'attr') ?>" style="background:#0B4EA2;color:#fff;text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:600;display:inline-block"><?= esc($label) ?></a></p>

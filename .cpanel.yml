@@ -1,4 +1,4 @@
-# cPanel Git™ Version Control deployment for the Versatile Products store.
+# cPanel Git™ Version Control deployment for the weightloss store.
 # Runs when you click "Deploy HEAD Commit" in cPanel › Git Version Control.
 #
 # Edit the three paths below if your cPanel username / PHP version differ:
@@ -11,7 +11,7 @@
 ---
 deployment:
   tasks:
-    - export APP=$HOME/versatile
+    - export APP=$HOME/weightloss
     - export PHP=/opt/cpanel/ea-php82/root/usr/bin/php
     - export COMPOSER=/opt/cpanel/composer/bin/composer
     - mkdir -p $APP

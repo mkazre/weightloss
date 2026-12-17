@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F4F9F1"/>
-      <stop offset="1" stop-color="#E3EFE6"/>
+      <stop offset="0" stop-color="#F3F8FF"/>
+      <stop offset="1" stop-color="#DCE9FA"/>
     </linearGradient>
   </defs>
   <rect width="400" height="300" fill="url(#g)"/>
-  <g transform="translate(200 150)" fill="none" stroke="#1B4D3E" stroke-opacity=".35" stroke-width="5" stroke-linejoin="round">
+  <g transform="translate(200 150)" fill="none" stroke="#0B4EA2" stroke-opacity=".35" stroke-width="5" stroke-linejoin="round">
     <path d="M-28 -70h56v18h-56z"/>
     <path d="M-36 -52h72c10 0 16 8 16 18v92c0 10-6 16-16 16h-72c-10 0-16-6-16-16v-92c0-10 6-18 16-18z"/>
-    <path d="M-30 -2h60M-30 18h44" stroke="#8DC63F" stroke-opacity=".8"/>
+    <path d="M-30 -2h60M-30 18h44" stroke="#D6203A" stroke-opacity=".8"/>
   </g>
-  <text x="200" y="268" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="15" font-weight="700" fill="#1B4D3E" fill-opacity=".45" letter-spacing="2">VERSATILE PRODUCTS</text>
+  <text x="200" y="268" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B4EA2" fill-opacity=".45" letter-spacing="2">PHOTO COMING SOON</text>
 </svg>

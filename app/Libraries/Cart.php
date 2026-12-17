@@ -127,7 +127,7 @@ class Cart
         }
         $id = substr(bin2hex(random_bytes(4)), 0, 8);
         $bundles = $this->bundles();
-        $bundles[$id] = ['name' => mb_substr(trim($name) ?: 'My cleaning package', 0, 80), 'created' => time()];
+        $bundles[$id] = ['name' => mb_substr(trim($name) ?: 'My wellness bundle', 0, 80), 'created' => time()];
         session()->set('cart_bundles', $bundles);
         $errors = [];
         foreach ($valid as $l) {
@@ -248,14 +248,14 @@ class Cart
 
     public function deliveryMethod(): string
     {
-        return session()->get('cart_delivery') === 'collect' ? 'collect' : 'delivery';
+        return session()->get('cart_delivery') === 'collect' && setting('collect_address') ? 'collect' : 'delivery';
     }
 
     /** Shipping quote for a province. */
     public static function shippingQuote(?string $province, float $itemsTotal, string $method = 'delivery', bool $freeShipCoupon = false): array
     {
         if ($method === 'collect') {
-            return ['cost' => 0.0, 'label' => 'Collect from warehouse', 'eta' => 'Ready in 1 business day', 'free' => true, 'known' => true, 'threshold' => null];
+            return ['cost' => 0.0, 'label' => 'Collection', 'eta' => 'Ready in 1 business day', 'free' => true, 'known' => true, 'threshold' => null];
         }
         if (! $province) {
             return ['cost' => 0.0, 'label' => 'Delivery (select province)', 'eta' => null, 'free' => false, 'known' => false, 'threshold' => (float) setting('free_shipping_threshold', 2500)];
@@ -495,7 +495,7 @@ class Cart
             $bid = null;
             if (str_starts_with((string) $row['variant_label'], 'bundle:')) {
                 [, $bid, $bname] = array_pad(explode(':', $row['variant_label'], 3), 3, '');
-                $bundles[$bid] ??= ['name' => $bname ?: 'My cleaning package', 'created' => time()];
+                $bundles[$bid] ??= ['name' => $bname ?: 'My wellness bundle', 'created' => time()];
             }
             $key = self::key((int) $row['product_id'], $opts, $bid);
             $items[$key] = array_filter([

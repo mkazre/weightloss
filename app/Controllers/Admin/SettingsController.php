@@ -33,8 +33,7 @@ class SettingsController extends AdminController
             'payfast_sandbox' => ['Sandbox / test mode', 'bool'], 'payfast_merchant_id' => ['Merchant ID', 'text'],
             'payfast_merchant_key' => ['Merchant key', 'secret'], 'payfast_passphrase' => ['Passphrase (Security settings in PayFast)', 'secret'],
         ],
-        'Home page stats' => [
-            'stat_years' => ['Years in business', 'text'], 'stat_accounts' => ['Business accounts', 'text'], 'stat_provinces' => ['Provinces delivered to', 'text'],
+        'Social links' => [
             'social_facebook' => ['Facebook URL', 'text'], 'social_instagram' => ['Instagram URL', 'text'], 'social_linkedin' => ['LinkedIn URL', 'text'],
         ],
     ];

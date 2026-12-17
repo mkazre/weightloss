@@ -71,9 +71,6 @@ class Catalog
         if (! empty($f['category_id'])) {
             $b->where('p.category_id', (int) $f['category_id']);
         }
-        if (! empty($f['concentrate'])) {
-            $b->where('p.is_concentrate', 1);
-        }
         if (! empty($f['badge'])) {
             $b->where('p.badge', $f['badge']);
         }

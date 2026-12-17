@@ -4,7 +4,7 @@
   <div class="page-head">
     <?= view('partials/crumbs', ['items' => ['Delivery & returns' => null]]) ?>
     <h1>Delivery &amp; returns</h1>
-    <p>Same-day dispatch on in-stock orders placed before 1pm. Free collection from our warehouse.</p>
+    <p>Orders normally leave within 1 to 3 business days after payment is confirmed. Products made to order can take longer.</p>
   </div>
   <h3>Delivery rates by province</h3>
   <div class="table-wrap mb-4">
@@ -18,8 +18,8 @@
     </table>
   </div>
   <div class="prose">
-    <h2>Collection</h2><p>Choose "Collect" at checkout to pick up from <?= esc(setting('collect_address')) ?> (<?= esc(setting('store_hours')) ?>). We'll notify you when it's ready.</p>
-    <h2>Returns &amp; damaged stock</h2><p>Report damaged or incorrect items within 48 hours of delivery with a photo and we'll replace them free of charge. Unopened stock can be returned within 14 days. For safety reasons, opened chemicals can only be returned if defective.</p>
+    <h2>Keeping products cool</h2><p>Put pens and vials in the fridge as soon as they arrive.</p>
+    <h2>Returns &amp; damaged stock</h2><p>Report damaged or incorrect items within 48 hours of delivery with a photo and we'll replace them free of charge. Pens, vials and needles cannot be returned once delivered unless they are damaged, defective or incorrect, because we cannot check how they were stored. This does not affect your rights under the Consumer Protection Act.</p>
     <p><a class="btn btn-outline" href="<?= site_url('contact?topic=' . urlencode('Order support')) ?>">Log a return</a></p>
   </div>
 </div>

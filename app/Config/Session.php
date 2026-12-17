@@ -66,7 +66,7 @@ class Session extends BaseConfig
         // Synced folders (OneDrive/Dropbox) sometimes flag writable/session read-only on Windows.
         // Fall back to a private folder in the system temp dir so the store keeps working.
         if ($this->driver === \CodeIgniter\Session\Handlers\FileHandler::class && ! is_writable($this->savePath)) {
-            $fallback = rtrim(sys_get_temp_dir(), '/\\') . DIRECTORY_SEPARATOR . 'versatile-sessions';
+            $fallback = rtrim(sys_get_temp_dir(), '/\\') . DIRECTORY_SEPARATOR . 'weightloss-sessions';
             if (! is_dir($fallback)) {
                 @mkdir($fallback, 0700, true);
             }

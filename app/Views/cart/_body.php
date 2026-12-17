@@ -3,10 +3,9 @@
   <div class="empty">
     <div class="ic"><?= icon('cart', 28) ?></div>
     <h3>Your cart is empty</h3>
-    <p>Browse the range, build a facility kit, or reorder from a saved list.</p>
+    <p>Browse the range to get started.</p>
     <div class="flex flex-wrap" style="justify-content:center">
       <a href="<?= site_url('shop') ?>" class="btn btn-primary">Browse products</a>
-      <a href="<?= site_url('kit-builder') ?>" class="btn btn-outline">Build a facility kit</a>
       <?php if (auth_user()): ?><a href="<?= site_url('account/lists') ?>" class="btn btn-ghost">My saved lists</a><?php endif ?>
     </div>
   </div>
@@ -57,9 +56,6 @@
         <form action="<?= site_url('cart/clear') ?>" method="post" data-confirm="Remove everything from your cart?"><?= csrf_field() ?><button class="btn btn-danger btn-sm" type="submit">Clear cart</button></form>
       </div>
     </div>
-    <?php if ($sum['total_litres'] > 0): ?>
-      <p class="small muted mt-2"><?= icon('droplet', 14) ?> This order contains <strong><?= rtrim(rtrim(number_format($sum['total_litres'], 2), '0'), '.') ?> litres</strong> of product.</p>
-    <?php endif ?>
   </div>
 
   <aside class="summary">

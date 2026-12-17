@@ -3,9 +3,9 @@
 <?php $catalog = new \App\Libraries\Catalog(); ?>
 <div class="container">
   <div class="page-head">
-    <?= view('partials/crumbs', ['items' => ['Bulk order pad' => null]]) ?>
-    <h1>Bulk order pad</h1>
-    <p>The whole range on one screen with live bulk pricing. Pick a size, type a quantity, and add everything to your cart in one click — ideal for monthly restocks.</p>
+    <?= view('partials/crumbs', ['items' => ['Quick order pad' => null]]) ?>
+    <h1>Quick order pad</h1>
+    <p>The whole range on one screen. Type quantities, then add everything to your cart at once.</p>
   </div>
   <div class="flex between flex-wrap mb-2">
     <div class="header-search" style="max-width:360px;flex:1"><?= icon('search', 18, 'icon-search') ?><input id="qo-filter" class="input" type="search" placeholder="Filter by name or SKU…" aria-label="Filter products"></div>

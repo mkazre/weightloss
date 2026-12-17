@@ -125,7 +125,7 @@ _modules/*
 /results/
 /phpunit.xml
 
-# --- Versatile project ---
+# --- Project ---
 # Local SQLite database, email previews and admin uploads never go to Git
 /writable/*.db
 /writable/mail/

@@ -69,7 +69,7 @@ class BundleController extends BaseController
             'prefill'    => $prefill,
             'prefillName' => $prefillName,
             'meta_title' => setting('bundle_headline', 'Build your own package') . ' | ' . setting('store_name'),
-            'meta_description' => 'Mix any cleaning products and sizes into your own package and save up to ' . (Catalog::bundleTiers() ? max(array_column(Catalog::bundleTiers(), 'percent')) : 0) . '%.',
+            'meta_description' => 'Mix any products into your own package and save up to ' . (Catalog::bundleTiers() ? max(array_column(Catalog::bundleTiers(), 'percent')) : 0) . '%.',
         ]);
     }
 
@@ -102,7 +102,7 @@ class BundleController extends BaseController
         if (! $lines) {
             return $this->respond(false, 'Add some products to your package first.');
         }
-        $name = mb_substr(trim((string) $this->request->getPost('name')) ?: 'My cleaning package', 0, 120);
+        $name = mb_substr(trim((string) $this->request->getPost('name')) ?: 'My wellness bundle', 0, 120);
         $id = model(SavedListModel::class)->insert(['user_id' => Auth::id(), 'name' => $name, 'is_bundle' => 1], true);
         foreach ($lines as $l) {
             if ($p = $this->catalog->find($l['product_id'])) {

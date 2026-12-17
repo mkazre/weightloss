@@ -21,14 +21,10 @@ Options -Indexes
 	RewriteCond %{REQUEST_URI} (.+)/$
 	RewriteRule ^ %1 [L,R=301]
 
-	# One canonical address: https://www.versatileproducts.co.za
-	# (must match app.baseURL in .env, otherwise logins/forms break across hosts)
-	RewriteCond %{HTTP_HOST} ^versatileproducts\.co\.za$ [NC]
-	RewriteRule ^ https://www.versatileproducts.co.za%{REQUEST_URI} [R=301,L]
-	RewriteCond %{HTTP_HOST} ^www\.versatileproducts\.co\.za$ [NC]
-	RewriteCond %{HTTPS} !=on
-	RewriteCond %{HTTP:X-Forwarded-Proto} !https
-	RewriteRule ^ https://www.versatileproducts.co.za%{REQUEST_URI} [R=301,L]
+	# Once the live domain is known, uncomment and edit to force one address
+	# (it must match app.baseURL in .env, otherwise logins/forms break):
+	# RewriteCond %{HTTP_HOST} ^yourdomain\.co\.za$ [NC]
+	# RewriteRule ^ https://www.yourdomain.co.za%{REQUEST_URI} [R=301,L]
 
 	# Checks to see if the user is attempting to access a valid file,
 	# such as an image or css document, if this isn't true it sends the

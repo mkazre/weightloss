@@ -1,4 +1,4 @@
-<h2 style="color:#1B4D3E;margin:0 0 8px">New order <?= esc($order['order_number']) ?></h2>
+<h2 style="color:#0B4EA2;margin:0 0 8px">New order <?= esc($order['order_number']) ?></h2>
 <p><strong><?= esc($order['first_name'] . ' ' . $order['last_name']) ?></strong><?= $order['company'] ? ' (' . esc($order['company']) . ')' : '' ?> · <?= esc($order['email']) ?> · <?= esc($order['phone']) ?><br>
 Payment: <?= esc(payment_methods()[$order['payment_method']] ?? $order['payment_method']) ?> · <?= $order['delivery_method'] === 'collect' ? 'Collection' : 'Delivery to ' . esc($order['ship_city'] . ', ' . $order['ship_province']) ?><?= $order['po_number'] ? ' · PO ' . esc($order['po_number']) : '' ?></p>
 <?= view('emails/_items', ['items' => $items]) ?>

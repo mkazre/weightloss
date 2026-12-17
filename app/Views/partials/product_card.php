@@ -12,7 +12,6 @@ $single  = ! $p['has_variants'];
     <div class="pcard-badges">
       <?php if ($p['badge']): ?><span class="badge badge-brand"><?= esc($p['badge']) ?></span><?php endif ?>
       <?php if ($p['on_sale']): ?><span class="badge badge-sale">Sale</span><?php endif ?>
-      <?php if ($p['is_concentrate']): ?><span class="badge badge-accent">Concentrate</span><?php endif ?>
     </div>
   </a>
   <div class="pcard-tools">

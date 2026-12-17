@@ -5,7 +5,7 @@
   <div class="container" style="position:relative;z-index:1">
     <?= view('partials/crumbs', ['items' => ['Build a bundle' => null]]) ?>
     <div class="eyebrow"><?= icon('box', 14) ?> Bundle builder</div>
-    <h1><?= esc(setting('bundle_headline', 'Build your own cleaning package')) ?></h1>
+    <h1><?= esc(setting('bundle_headline', 'Build your own wellness bundle')) ?></h1>
     <p>Mix any products and sizes into one package. The more <em>different</em> products you add, the bigger the discount — up to <strong style="color:var(--accent)"><?= (float) $maxPct ?>% off</strong> the whole bundle.</p>
     <div class="bb-steps">
       <?php foreach ($tiers as $t): ?>
@@ -51,9 +51,9 @@
     <aside class="bb-panel" aria-label="Your package" aria-live="polite">
       <div class="hd">
         <label for="bb-name" class="xs" style="color:#CBD5E1;font-weight:600">Name your package</label>
-        <input id="bb-name" class="input mt-1" maxlength="80" value="<?= esc($prefillName ?: 'My cleaning package', 'attr') ?>">
+        <input id="bb-name" class="input mt-1" maxlength="80" value="<?= esc($prefillName ?: 'My wellness bundle', 'attr') ?>">
         <div class="bb-meter" id="bb-meter"></div>
-        <div class="small" id="bb-msg" style="color:#D1FAE5"></div>
+        <div class="small" id="bb-msg" style="color:#DCEBFF"></div>
       </div>
       <div class="bd" id="bb-lines"><div class="bb-empty"><?= icon('box', 26) ?><br>Your package is empty.<br>Pick at least <?= $minItems ?> different products to unlock bundle pricing.</div></div>
       <div class="ft">

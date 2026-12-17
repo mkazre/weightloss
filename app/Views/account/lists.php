@@ -4,7 +4,7 @@
   <?= view('account/_nav') ?>
   <div>
     <h1 style="font-size:30px">Saved order lists</h1>
-    <p class="muted">Create a list per site or cleaning schedule — then add the whole list to your cart in one click.</p>
+    <p class="muted">Save the products you buy often, then add them all to your cart at once.</p>
     <form action="<?= site_url('account/lists') ?>" method="post" class="input-group mb-3" style="max-width:480px">
       <?= csrf_field() ?><input class="input" name="name" placeholder="New list, e.g. Sandton branch – monthly" required><button class="btn btn-primary" type="submit"><?= icon('plus', 16) ?> Create</button>
     </form>

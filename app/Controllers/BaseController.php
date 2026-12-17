@@ -30,7 +30,7 @@ abstract class BaseController extends Controller
     /** Render a storefront page with SEO meta. */
     protected function page(string $view, array $data = []): string
     {
-        $data['meta_title']       = $data['meta_title'] ?? setting('store_name', 'Versatile Products');
+        $data['meta_title']       = $data['meta_title'] ?? setting('store_name', 'Weightloss Store');
         $data['meta_description'] = $data['meta_description'] ?? setting('store_tagline');
         return view($view, $data);
     }

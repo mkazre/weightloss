@@ -11,7 +11,7 @@
 <div class="login-wrap">
   <form class="login-card" action="<?= site_url('admin/login') ?>" method="post">
     <?= csrf_field() ?>
-    <img src="<?= base_url('assets/img/logo.png') ?>" alt="Versatile Products" style="height:64px;margin:0 auto 12px">
+    <img src="<?= base_url('assets/img/logo.png') ?>" alt="<?= esc(setting('store_name'), 'attr') ?>" style="height:64px;margin:0 auto 12px">
     <h2 class="text-center" style="font-size:22px">Commerce admin</h2>
     <p class="text-center muted small">Sign in with your staff account.</p>
     <?= flash() ?>

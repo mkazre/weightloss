@@ -1,20 +1,20 @@
-/* Versatile admin shell — builds on store.css tokens/components */
+/* Admin shell — builds on store.css tokens/components */
 body.admin { background: #F4F6F8; display: block; font-size: 14px; }
 .adm { display: grid; grid-template-columns: 248px 1fr; min-height: 100vh; }
-.adm-side { background: #10372B; color: #B8C9C1; position: sticky; top: 0; height: 100vh; overflow-y: auto; display: flex; flex-direction: column; }
+.adm-side { background: #082A5E; color: #B9CCE8; position: sticky; top: 0; height: 100vh; overflow-y: auto; display: flex; flex-direction: column; }
 .adm-brand { display: flex; align-items: center; gap: 10px; padding: 18px 18px 14px; border-bottom: 1px solid rgba(255,255,255,.08); }
 .adm-brand img { height: 38px; background: #fff; border-radius: 8px; padding: 3px 6px; }
 .adm-brand strong { color: #fff; font-family: var(--font-display); font-size: 15px; line-height: 1.1; }
-.adm-brand small { display: block; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.adm-brand small { display: block; color: var(--on-dark); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
 .adm-nav { padding: 12px 10px; flex: 1; }
-.adm-nav .grp { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: #6F8D80; padding: 14px 10px 6px; font-weight: 700; }
-.adm-nav a { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 8px; color: #C9D8D1; font-weight: 500; font-size: 14px; }
+.adm-nav .grp { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; color: #7F9CC6; padding: 14px 10px 6px; font-weight: 700; }
+.adm-nav a { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 8px; color: #CBDBF2; font-weight: 500; font-size: 14px; }
 .adm-nav a:hover { background: rgba(255,255,255,.06); color: #fff; }
-.adm-nav a.on { background: rgba(141,198,63,.16); color: #fff; font-weight: 600; }
-.adm-nav a.on .icon { color: var(--accent); }
-.adm-nav .cnt { margin-left: auto; background: var(--accent); color: #10372B; font-size: 11px; font-weight: 700; border-radius: 99px; padding: 1px 7px; }
+.adm-nav a.on { background: rgba(156,200,255,.18); color: #fff; font-weight: 600; }
+.adm-nav a.on .icon { color: var(--on-dark); }
+.adm-nav .cnt { margin-left: auto; background: var(--accent); color: #fff; font-size: 11px; font-weight: 700; border-radius: 99px; padding: 1px 7px; }
 .adm-side-foot { padding: 14px 18px; border-top: 1px solid rgba(255,255,255,.08); font-size: 12.5px; }
-.adm-side-foot a { color: #C9D8D1; display: flex; gap: 8px; align-items: center; padding: 4px 0; }
+.adm-side-foot a { color: #CBDBF2; display: flex; gap: 8px; align-items: center; padding: 4px 0; }
 .adm-main { min-width: 0; }
 .adm-top { background: #fff; border-bottom: 1px solid var(--border); padding: 12px 28px; display: flex; align-items: center; gap: 16px; position: sticky; top: 0; z-index: 30; }
 .adm-top h1 { font-size: 20px; margin: 0; }
@@ -46,7 +46,7 @@ body.admin { background: #F4F6F8; display: block; font-size: 14px; }
 @media (max-width: 1100px) { .stat-grid { grid-template-columns: repeat(2, 1fr); } }
 .stat { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
 .stat .l { font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
-.stat .l .icon { color: var(--accent-600); }
+.stat .l .icon { color: var(--brand); }
 .stat .n { font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--ink); margin-top: 6px; }
 .stat .d { font-size: 12px; margin-top: 2px; }
 .up { color: var(--ok); } .down { color: var(--danger); }
@@ -62,7 +62,7 @@ body.admin { background: #F4F6F8; display: block; font-size: 14px; }
 .tabs-mini a .c { color: var(--faint); font-weight: 500; margin-left: 4px; }
 .thumb { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; background: var(--surface); }
 .bar-chart { display: flex; align-items: flex-end; gap: 4px; height: 200px; padding-top: 10px; }
-.bar-chart .b { flex: 1; background: linear-gradient(180deg, var(--accent), var(--brand)); border-radius: 4px 4px 0 0; min-height: 2px; position: relative; }
+.bar-chart .b { flex: 1; background: linear-gradient(180deg, #3B8BF0, var(--brand)); border-radius: 4px 4px 0 0; min-height: 2px; position: relative; }
 .bar-chart .b:hover { opacity: .8; }
 .bar-chart .b span { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 11px; padding: 3px 6px; border-radius: 4px; white-space: nowrap; display: none; margin-bottom: 4px; z-index: 2; }
 .bar-chart .b:hover span { display: block; }
@@ -91,13 +91,13 @@ body.admin { background: #F4F6F8; display: block; font-size: 14px; }
 .gal label { position: relative; display: block; }
 .gal img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; }
 .gal input { position: absolute; top: 4px; right: 4px; }
-.login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(150deg, #10372B, #1B4D3E 60%, #2A6A4E); padding: 20px; }
+.login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(150deg, #082A5E, #0B4EA2 60%, #1673DD); padding: 20px; }
 .login-card { background: #fff; border-radius: 18px; padding: 36px; width: 100%; max-width: 400px; box-shadow: var(--shadow-lg); }
 .kv { display: grid; grid-template-columns: 140px 1fr; gap: 8px 12px; font-size: 13.5px; }
 .kv dt { color: var(--muted); }
 .kv dd { margin: 0; color: var(--ink); }
 .note-item { border-left: 3px solid var(--border-2); padding: 4px 0 4px 12px; margin-bottom: 12px; font-size: 13px; }
-.note-item.cust { border-left-color: var(--accent); }
+.note-item.cust { border-left-color: var(--brand); }
 .note-item small { color: var(--muted); display: block; }
 .empty-sm { padding: 28px; text-align: center; color: var(--muted); }
 .bulk-bar { display: none; gap: 8px; align-items: center; padding: 10px 14px; background: var(--brand-50); border-bottom: 1px solid var(--border); }

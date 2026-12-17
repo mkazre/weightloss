@@ -9,7 +9,7 @@
 </head>
 <body style="display:flex;align-items:center;justify-content:center;background:var(--surface)">
   <div class="card text-center" style="max-width:460px;margin:24px">
-    <img src="<?= base_url('assets/img/logo.png') ?>" alt="Versatile Products" style="height:60px;margin:0 auto 16px">
+    <img src="<?= base_url('assets/img/logo.png') ?>" alt="<?= esc(setting('store_name'), 'attr') ?>" style="height:60px;margin:0 auto 16px">
     <h2 style="font-size:22px">Taking you to PayFast…</h2>
     <p class="muted">Order <strong><?= esc($order['order_number']) ?></strong> · <?= money($order['grand_total']) ?></p>
     <?php if ($sandbox): ?><div class="alert alert-warn" style="text-align:left"><?= icon('alert', 18) ?><div>PayFast <strong>sandbox</strong> mode — no real money will be taken. Switch to live in Admin › Settings.</div></div><?php endif ?>

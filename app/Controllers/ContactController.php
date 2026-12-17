@@ -8,7 +8,7 @@ use App\Models\NewsletterModel;
 
 class ContactController extends BaseController
 {
-    public const TOPICS = ['General enquiry', 'Request a quote', 'Dosing plan', 'Business account', 'Order support', 'Product / SDS question'];
+    public const TOPICS = ['General enquiry', 'Request a quote', 'Business account', 'Order support', 'Product question'];
 
     public function index()
     {

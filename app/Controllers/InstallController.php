@@ -66,7 +66,7 @@ class InstallController extends Controller
             if ($isFresh) {
                 \Config\Database::seeder()->call('StoreSeeder');
                 $log[] = 'Fresh install: catalogue, settings, shipping zones, coupons and first admin created.';
-                $log[] = 'Admin login: admin@versatileproducts.co.za / ' . \App\Database\Seeds\StoreSeeder::$adminPassword . ' — shown only once. Save it now.';
+                $log[] = 'Admin login: admin@example.co.za / ' . \App\Database\Seeds\StoreSeeder::$adminPassword . ' — shown only once. Save it now.';
             } else {
                 $log[] = 'Existing store data found — seeding skipped (your products, orders and settings are untouched).';
             }
@@ -105,14 +105,14 @@ class InstallController extends Controller
     {
         $h   = static fn ($s) => htmlspecialchars((string) $s, ENT_QUOTES, 'UTF-8');
         $out = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            . '<meta name="robots" content="noindex, nofollow"><title>Versatile installer</title><style>'
+            . '<meta name="robots" content="noindex, nofollow"><title>Store installer</title><style>'
             . 'body{font-family:system-ui,sans-serif;background:#f4f6f5;color:#1d2b24;margin:0;padding:32px 16px}'
             . '.card{max-width:640px;margin:0 auto;background:#fff;border:1px solid #dfe5e2;border-radius:12px;padding:28px}'
             . 'h1{font-size:22px;margin:0 0 4px}p{color:#5b6b63}ul{list-style:none;padding:0}li{padding:6px 0;border-bottom:1px solid #eef1ef}'
-            . '.y{color:#1a7f4b;font-weight:700}.n{color:#b42318;font-weight:700}input{width:100%;padding:10px;border:1px solid #ccd5d0;border-radius:8px;box-sizing:border-box}'
-            . 'button{margin-top:12px;background:#1a7f4b;color:#fff;border:0;border-radius:8px;padding:11px 18px;font-weight:600;cursor:pointer}'
-            . '.box{padding:14px;border-radius:8px;margin:16px 0}.ok{background:#e8f5ee}.bad{background:#fdecea}</style></head><body><div class="card">'
-            . '<h1>Versatile Products · installer / updater</h1><p>Runs database migrations and, on an empty database, creates the starter store.</p>';
+            . '.y{color:#0B4EA2;font-weight:700}.n{color:#b42318;font-weight:700}input{width:100%;padding:10px;border:1px solid #ccd5d0;border-radius:8px;box-sizing:border-box}'
+            . 'button{margin-top:12px;background:#0B4EA2;color:#fff;border:0;border-radius:8px;padding:11px 18px;font-weight:600;cursor:pointer}'
+            . '.box{padding:14px;border-radius:8px;margin:16px 0}.ok{background:#EAF2FD}.bad{background:#fdecea}</style></head><body><div class="card">'
+            . '<h1>Store installer / updater</h1><p>Runs database migrations and, on an empty database, creates the starter store.</p>';
 
         if ($result) {
             $out .= '<div class="box ' . ($result['ok'] ? 'ok' : 'bad') . '"><strong>' . ($result['ok'] ? 'Done.' : 'Not completed.') . '</strong><ul>';

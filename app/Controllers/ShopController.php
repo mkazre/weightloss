@@ -18,7 +18,6 @@ class ShopController extends BaseController
             'min'         => is_numeric($g['min'] ?? null) ? $g['min'] : '',
             'max'         => is_numeric($g['max'] ?? null) ? $g['max'] : '',
             'in_stock'    => ! empty($g['in_stock']),
-            'concentrate' => ! empty($g['concentrate']),
         ];
     }
 
@@ -60,7 +59,7 @@ class ShopController extends BaseController
             'wish'       => (new Wishlist())->ids(),
             'compare'    => Browsing::compareIds(),
             'meta_title' => $title . ' | ' . setting('store_name'),
-            'meta_description' => $cat['description'] ?? 'Shop commercial cleaning chemicals online — concentrates, degreasers, disinfectants and more, delivered nationwide.',
+            'meta_description' => $cat['description'] ?? 'Shop L-Carnitine, MICC and vitamin B12 pens, vials and injection supplies online, delivered nationwide.',
         ]);
     }
 

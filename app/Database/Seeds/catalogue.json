@@ -1,0 +1,557 @@
+[
+  {
+    "external_id": "10425661259915",
+    "slug": "alcohol-swabs",
+    "name": "Alcohol Swabs",
+    "category": "Injection supplies",
+    "live": true,
+    "regular_price": 29.99,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "Individually packaged alcohol swabs designed for convenient and hygienic skin preparation before injections. Each swab contains 70% isopropyl alcohol to effectively cleanse the skin before use.\n\nPack includes: 50 individually sealed alcohol swabs.\n\nIdeal for use with subcutaneous injections and everyday medical applications.",
+    "images": [
+      "assets/img/products/alcohol-swabs.webp"
+    ],
+    "source": "https://novanad.co.za/products/alcohol-swabs",
+    "short_description": "50 individually sealed swabs with 70% isopropyl alcohol for cleaning the skin before an injection."
+  },
+  {
+    "external_id": "10341737824395",
+    "slug": "novofine-pen-needles-32g-4mm",
+    "name": "Novofine Pen Needles 32G 4mm",
+    "category": "Injection supplies",
+    "live": true,
+    "regular_price": 115.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "Pack of 30 sterile pen needles designed for comfortable, precise subcutaneous injections. Each needle is individually sealed for hygiene and is compatible with most standard injection pens. Compact, easy to use, and ideal for single-use applications.",
+    "images": [
+      "assets/img/products/novofine-pen-needles-32g-4mm.webp",
+      "assets/img/products/novofine-pen-needles-32g-4mm-2.webp"
+    ],
+    "source": "https://novanad.co.za/products/novofine-pen-needles-32g-4mm",
+    "short_description": "Pack of 30 sterile 32G 4mm pen needles, compatible with most standard injection pens."
+  },
+  {
+    "external_id": "8379896529035",
+    "slug": "disposable-sharps-bin",
+    "name": "Disposable Sharps Bin",
+    "category": "Injection supplies",
+    "live": true,
+    "regular_price": 169.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "The NovaNAD+ Disposable Sharps Bin is designed for the safe collection and disposal of used needles and sharps. Made from durable, puncture-resistant plastic with a secure locking lid, it offers a simple and hygienic solution for home use. Compact and easy to store, it's an essential accessory for anyone using injectable wellness products, helping keep your environment safe while ensuring responsible disposal of medical sharps.",
+    "images": [
+      "assets/img/products/disposable-sharps-bin.webp"
+    ],
+    "source": "https://novanad.co.za/products/disposable-sharps-bin",
+    "short_description": "Puncture-resistant bin with a locking lid for safely disposing of used needles."
+  },
+  {
+    "external_id": "8369927094411",
+    "slug": "pen-cooler-case",
+    "name": "Pen Cooler Case",
+    "category": "Injection supplies",
+    "live": true,
+    "regular_price": 250.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "Pen Cooler & Travel Case\n\nKeep your NovaNAD+ pen protected wherever you go with the Pen Travel Case. Designed with a compact, travel-friendly hard shell and a reusable cooling ice pack, it helps maintain a cool environment for your pen while protecting it from bumps and everyday wear. Lightweight, durable and easy to carry, it's a practical companion for work, travel and daily use.\n\nFeatures:\n• Durable hard-shell protective case\n• Includes reusable cooling ice pack\n• Compact, lightweight and travel-friendly\n• Helps keep pen cool while on the go\n• Secure zippered design with dedicated storage compartments\n• Ideal for everyday use, holidays and business travel\n\nPackage Includes:\n• 1 × Pen Cooler Case\n• 1 × Reusable Cooling Ice Pack",
+    "images": [
+      "assets/img/products/pen-travel-case.webp"
+    ],
+    "source": "https://novanad.co.za/products/pen-travel-case",
+    "short_description": "Hard-shell travel case with a reusable ice pack to keep your pen cool and protected."
+  },
+  {
+    "external_id": "8353664204939",
+    "slug": "cellular-reset-duo-nad-glutathione",
+    "name": "Cellular Reset Duo | NAD+ & Glutathione",
+    "category": "Wellness & energy",
+    "live": false,
+    "regular_price": 2899.0,
+    "sale_price": 2499.0,
+    "supplier_sku": "BUNDLE-RESET-DUO",
+    "description": "Bundle & Save R400. Our two most-loved essentials, together in one bundle.\n\nCellular Reset Duo\n\nA straightforward starting stack: NovaNAD+, featuring NAD+ — a coenzyme involved in cellular energy metabolism — paired with Glutathione, an antioxidant produced naturally by the body. It's the combination our customers reach for most — now bundled at a saving.\n\nWhat's inside\n• NovaNAD+ Vial — 10ml (100mg/ml, 1000mg): NAD+ for subcutaneous injection. Maintenance dose 0.5ml, 2–3× per week.\n• Glutathione Vial — 10ml (200mg/ml): glutathione, an antioxidant produced naturally by the body, for subcutaneous injection.\n\nWhy bundle them\n\nNAD+ and glutathione are both molecules found naturally in the body, and each is a focus of ongoing research in cellular biology. Bundling them makes it simple to run both as part of one consistent wellness routine — at a saving over buying separately.\n\nVials use insulin needles — no pen needle kit required. Syringes and swabs are sold separately — add a Syringes & Swab Pack for hassle-free administration.",
+    "images": [
+      "assets/img/products/cellular-reset-duo-nad-glutathione.webp"
+    ],
+    "source": "https://novanad.co.za/products/cellular-reset-duo-nad-glutathione",
+    "short_description": "Bundle & Save R400. Our two most-loved essentials, together in one bundle."
+  },
+  {
+    "external_id": "8353664663691",
+    "slug": "glow-bundle-glutathione-biotin-copper-peptide-serum",
+    "name": "Glow Bundle | Glutathione, Biotin & Copper Peptide Serum",
+    "category": "Hair, skin & nails",
+    "live": false,
+    "regular_price": 4339.0,
+    "sale_price": 3699.0,
+    "supplier_sku": "BUNDLE-GLOW",
+    "description": "Bundle & Save R640. A skin, hair and nails routine — inside and out.\n\nGlow Bundle\n\nA routine built from within and on the surface. This bundle pairs two injectable staples — Glutathione, an antioxidant produced naturally by the body, and Nova Biotin, featuring biotin (vitamin B7), a nutrient that contributes to the maintenance of normal hair and skin — with our topical Copper Peptide Serum for surface hydration.\n\nWhat's inside\n• Glutathione Vial — 10ml (200mg/ml): glutathione, an antioxidant produced naturally by the body, for subcutaneous injection.\n• Nova Biotin Vial — 4ml (20mg/ml): biotin (vitamin B7), a nutrient that contributes to the maintenance of normal hair and skin.\n• Copper Peptide Serum + Hyaluronic Acid: a topical serum formulated with copper peptides and hyaluronic acid for hydration.\n\nWhy bundle them\n\nGlutathione and biotin are taken internally, while the copper peptide serum is applied to the skin's surface — an inside-and-out routine in one bundle, at a saving over buying separately.\n\nVials use insulin needles — no pen needle kit required. Syringes and swabs are sold separately. The serum is topical.",
+    "images": [
+      "assets/img/products/glow-bundle-glutathione-biotin-copper-peptide-serum.webp"
+    ],
+    "source": "https://novanad.co.za/products/glow-bundle-glutathione-biotin-copper-peptide-serum",
+    "short_description": "A routine built from within and on the surface. This bundle pairs two injectable staples — Glutathione, an antioxidant produced naturally by the body, and Nova Biotin, featuring biotin (vitamin B7), a nutrient that contributes to the maintenance of normal hair and skin — with our topical Copper Pept"
+  },
+  {
+    "external_id": "8353665187979",
+    "slug": "lean-lit-bundle",
+    "name": "Lean & Lit Bundle | L-Carnitine, MICC & B12",
+    "category": "Weight-management bundles",
+    "live": true,
+    "regular_price": 3930.0,
+    "sale_price": 3349.0,
+    "supplier_sku": "BUNDLE-LEAN-LIT",
+    "description": "Bundle & Save R581. Three complementary formulations in one convenient bundle.\n\nLean & Lit Metabolic Bundle\n\nThree formulations, one routine. L-Carnitine is an amino-acid derivative involved in fatty-acid transport within cells, MICC is a blend of methionine, inositol, choline and B12, and Nova B12 is a vitamin involved in cellular energy metabolism — brought together to support your daily wellness routine.\n\nWhat's inside\n• Nova L-Carnitine Vial — 10ml (200mg/ml): L-carnitine, a compound involved in fatty-acid transport within cells and a focus of ongoing research in cellular biology. Dose 1ml 3× per week or pre-workout.\n• MICC Metabolic Support Pen: a blend of methionine, inositol, choline & B12 — compounds involved in cellular metabolism.\n• Nova B12 Vial — 10ml (1mg/ml): vitamin B12, a coenzyme involved in cellular energy metabolism. Dose 0.5–1ml weekly.\n\nAbout the pairing\n\nL-Carnitine, MICC and B12 each play distinct roles in cellular metabolism — combined here as a single, convenient part of a wellness routine.\n\nVials use insulin needles — no pen needle kit required. Syringes and swabs are sold separately — add a Syringes & Swab Pack for hassle-free administration.",
+    "images": [
+      "assets/img/products/lean-lit-bundle-l-carnitine-micc-b12.webp"
+    ],
+    "source": "https://novanad.co.za/products/lean-lit-bundle-l-carnitine-micc-b12",
+    "short_description": "L-Carnitine 10ml vial, MICC pen and Nova B12 10ml vial together in one bundle."
+  },
+  {
+    "external_id": "8353665843339",
+    "slug": "focus-energy-bundle-nad-revive-nrg3-b12",
+    "name": "Focus & Energy Bundle | NAD+, Revive NRG3 & B12",
+    "category": "Wellness & energy",
+    "live": false,
+    "regular_price": 3495.0,
+    "sale_price": 2999.0,
+    "supplier_sku": "BUNDLE-FOCUS-ENERGY",
+    "description": "Bundle & Save R496. Three formulations, one daily wellness routine.\n\nFocus & Energy Bundle\n\nA three-part wellness routine. NovaNAD+ contains NAD+, a coenzyme involved in cellular energy metabolism, Revive NRG3 (Synapsin) is a needle-free nasal spray, and Nova B12 provides vitamin B12, a coenzyme involved in cellular metabolism — combined in a single convenient bundle.\n\nWhat's inside\n• NovaNAD+ Vial — 10ml (100mg/ml, 1000mg): NAD+, a coenzyme involved in cellular energy metabolism and a focus of ongoing research in cellular biology. Maintenance dose 0.5ml, 2–3× per week.\n• Revive NRG3 (Synapsin) Nasal Spray: a needle-free nasal spray formulated as part of a daily wellness routine.\n• Nova B12 Vial — 5ml (1mg/ml): vitamin B12, a coenzyme involved in cellular energy metabolism.\n\nAbout the pairing\n\nNAD+ and vitamin B12 are both coenzymes involved in cellular energy metabolism, while Revive NRG3 offers a needle-free format — three complementary parts of a single wellness routine.\n\nVials use insulin needles — no pen needle kit required. Syringes and swabs are sold separately. The nasal spray is needle-free.",
+    "images": [
+      "assets/img/products/focus-energy-bundle-nad-revive-nrg3-b12.webp"
+    ],
+    "source": "https://novanad.co.za/products/focus-energy-bundle-nad-revive-nrg3-b12",
+    "short_description": "A three-part wellness routine. NovaNAD+ contains NAD+, a coenzyme involved in cellular energy metabolism, Revive NRG3 (Synapsin) is a needle-free nasal spray, and Nova B12 provides vitamin B12, a coenzyme involved in cellular metabolism — combined in a single convenient bundle."
+  },
+  {
+    "external_id": "7866711638155",
+    "slug": "ghk-cu-copper-peptide-serum",
+    "name": "Copper Peptide Serum",
+    "category": "Hair, skin & nails",
+    "live": false,
+    "regular_price": 1900.0,
+    "sale_price": null,
+    "supplier_sku": "8",
+    "description": "Copper Peptide Serum + Hyaluronic Acid\nA Peptide & Hydration Formula for Daily Skincare\n\nCopper Peptide Serum combines GHK-Cu copper peptides with hyaluronic acid, a well-known humectant that binds water. The lightweight formula is designed to layer easily into your daily skincare routine, morning and evening.\n\nKey Features:\n• Copper Peptides: a copper-binding peptide and a focus of ongoing research in skincare science.\n• Hyaluronic Acid: a humectant widely used in hydrating skincare formulas.\n• Lightweight Serum Texture: designed to layer under moisturizer or sunscreen.\n• Twice-Daily Application: formulated for morning and evening use on face, neck, and décolletage.\n• Simple Routine Fit: apply after cleansing and before moisturizer.\n\nSuited To:\n✔ Daily morning and evening skincare routines\n✔ Those who want a peptide serum alongside hydration\n✔ People who prefer lightweight, layerable formulas\n✔ Anyone building a consistent, structured routine\n\nHow to Use:\nApply 3–5 drops to clean, dry skin in the morning and evening. Gently massage into the face, neck, and décolletage. Follow with your moisturizer or sunscreen.",
+    "images": [
+      "assets/img/products/ghk-cu-copper-peptide-serum.webp"
+    ],
+    "source": "https://novanad.co.za/products/ghk-cu-copper-peptide-serum",
+    "short_description": "Copper Peptide Serum combines GHK-Cu copper peptides with hyaluronic acid, a well-known humectant that binds water. The lightweight formula is designed to layer easily into your daily skincare routine, morning and evening."
+  },
+  {
+    "external_id": "8128701661323",
+    "slug": "novanad-vial-10ml-300mg-ml-3000mg",
+    "name": "NovaNAD+ Vial | 10ml (300mg/ml) 3000mg",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 5700.0,
+    "sale_price": 3900.0,
+    "supplier_sku": null,
+    "description": "NovaNAD+ – 10ml Vial | 300mg/ml High dose formula\n\nHow to draw from a vial | How to perform an injection\n\nDosage (Maintenance Phase): 0.3ml – 2–3 times per week\n\n0.3ml = 90mg NAD\n\nLoading Phase:\n• Day 1 – 0.1ml\n• Day 2 – 0.2ml\n• Day 3 – 0.3ml\n• Day 4 – 0.3ml\n• Day 5 – 0.3ml\n• Day 6 – 0.3ml\n• Day 7 – 0.3ml\n\nAfter loading, continue with Maintenance Phase. Maintenance amount: 270mg/week. Vial lasts 11 weeks on maintenance\n\nImportant: Dose 2–3× per week due to NAD+’s short half-life. With NovaNAD+, you can easily do this at home in just minutes.\n\nUnderstanding NAD+\n\nNAD+ at a glance\n• NAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every living cell\n• It is involved in cellular energy metabolism and cell signalling\n• NAD+ levels are reported to decline with age — a focus of ongoing research in cellular biology\n• NovaNAD+ delivers NAD+ by subcutaneous injection, without passing through the digestive tract\n• Formulated to support your daily wellness routine\n• Independently tested for identity and purity\n\nWhat to Expect with NAD+ Injections\n\nSome people notice temporary sensations during or shortly after an injection, especially when first starting. Sensations vary between individuals.\n\nCommon Sensations\n• A warm “rush” or wave through the body\n• Slight increase in heart rate or shortness of breath\n• Mild clamminess or light nausea\n• Restlessness or anxious energy\n\nIf you feel unwell, discontinue use and consult a healthcare professional.\n\nTips to Make It Smoother\n• Go slow: injecting more gradually allows the liquid to diffuse at a comfortable pace.\n• Choose a fatty area: injecting into areas with more subcutaneous fat (like abdomen or outer thigh) helps spread the liquid slowly.\n• Start low, build up:\n• If you’re using the NAD+ Pen → begin with 15 clicks for your first sessions.\n• If you’re using the NAD+ Vial → start with 0.25 ml and increase as your body adapts.\n\nDetailed Analysis (click to expand)\n\nNovaNAD+ – Frequently Asked Questions\n\nWhat is NovaNAD+?\n\nNovaNAD+ is an NAD+ formulation designed for subcutaneous injection. NAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every living cell and is involved in cellular energy metabolism. It is independently tested for identity and purity.\n\nHow does NovaNAD+ work?\n\nNAD+ is a coenzyme involved in cellular energy metabolism and cell signalling, and it is a focus of ongoing research in cellular biology. NovaNAD+ is designed to be used consistently as part of a daily wellness routine.\n\nWhy inject instead of taking oral NAD+?\n\nSubcutaneous injection delivers the formula into the tissue beneath the skin, without passing through the digestive tract. It can be done at home in minutes, without the time commitment of an IV drip.\n\nHow often should I take NovaNAD+?\n\nWe recommend 2–3 doses per week, as NAD+ has a short half-life in the body. Many users start with a short loading phase, then move to a maintenance schedule.\n\nIs NovaNAD+ safe?\n\nNovaNAD+ is sterile-filtered and independently tested for identity and purity. Sensations vary between individuals. Consult your healthcare provider before starting, and if you feel unwell during use, discontinue and seek medical advice.\n\nHow long until I notice results?\n\nExperiences vary between individuals, and we do not promise specific results. NovaNAD+ is intended to be used consistently as part of a daily wellness routine.\n\nHow is NovaNAD+ stored?\n\nStore your NovaNAD+ vial in the refrigerator between 2°C and 8°C (36°F–46°F). Avoid freezing and keep away from direct sunlight. Once opened, use within the recommended time frame to maintain potency.\n\nDo I need a prescription?\n\nRegulations differ by region. Please check the regulations that apply in your location before purchasing.",
+    "images": [
+      "assets/img/products/novanad-vial-10ml-300mg-ml-3000mg.webp"
+    ],
+    "source": "https://novanad.co.za/products/novanad-vial-10ml-300mg-ml-3000mg",
+    "short_description": "After loading, continue with Maintenance Phase. Maintenance amount: 270mg/week. Vial lasts 11 weeks on maintenance"
+  },
+  {
+    "external_id": "8075605966987",
+    "slug": "micc-metabolic-support-pen",
+    "name": "MICC Metabolic Support Pen",
+    "category": "MICC metabolic support",
+    "live": true,
+    "regular_price": 2400.0,
+    "sale_price": 1700.0,
+    "supplier_sku": null,
+    "description": "MICC Metabolic Support Pen\n\nThe MICC Metabolic Support Pen is a precision-dosed injectable blend of lipotropic nutrients and methylcobalamin (Vitamin B12), formulated to support your daily wellness routine.\n\nEach pre-mixed pen delivers measured, click-based doses, making a consistent weekly routine simple to follow at home.\n\nMICC can be used on its own or, with your practitioner’s guidance, alongside a medically supervised programme.\n\nHow it works\n\nRecommended dosing: 30 - 60 clicks once a week.\n\nMethionine, inositol, choline and vitamin B12 are nutrients involved in normal cellular metabolism — an area of ongoing study in nutritional science.\n\nKey ingredients\n\nMethionine\nAn essential amino acid used by the body in normal metabolic processes.\n\nInositol\nA naturally occurring nutrient found in cell membranes and involved in cell signalling.\n\nCholine\nAn essential nutrient involved in cell-membrane structure and lipid transport.\n\nMethylcobalamin (Vitamin B12)\nAn active form of vitamin B12, a coenzyme involved in normal cellular metabolism.\n\nWhat it offers\n• A pre-mixed, click-dosed pen format\n• Measured, consistent weekly dosing\n• A simple addition to a structured wellness routine\n• Convenient at-home administration\n\nWho it’s for\n• Individuals building a structured daily wellness routine\n• Those who prefer a pre-mixed pen over drawing from a vial\n• Anyone on a medically supervised programme, with their practitioner’s guidance\n\nLooking for personalised guidance?\n\nGenX Longevity offers consultations with healthcare professionals who can help you decide whether MICC fits your routine.\n\nTo learn more or book a consultation, please contact the team at:\nwww.genxlongevity.co.za\n\nPrecision-dosed. Pre-mixed.\nFormulated to support your daily wellness routine.",
+    "images": [
+      "assets/img/products/micc-metabolic-support-pen.webp",
+      "assets/img/products/pen-travel-case-gallery.webp"
+    ],
+    "source": "https://novanad.co.za/products/micc-metabolic-support-pen",
+    "short_description": "Pre-mixed weekly pen with methionine, inositol, choline and vitamin B12: nutrients involved in normal metabolism."
+  },
+  {
+    "external_id": "7900022964363",
+    "slug": "glutathione-nasal-spray-detox-glow-antioxidant",
+    "name": "Glutathione Nasal Spray",
+    "category": "Hair, skin & nails",
+    "live": false,
+    "regular_price": 2100.0,
+    "sale_price": 1500.0,
+    "supplier_sku": null,
+    "description": "Description:\nGlutathione is a tripeptide antioxidant produced naturally in the body and a focus of ongoing research in cellular biology. This nasal spray offers a needle-free way to include glutathione in your daily wellness routine. The nasal format bypasses the digestive tract, where oral glutathione is broken down.\n\nHow to use:\nAdminister 1–2 sprays per nostril daily. Use consistently as part of your daily routine.\n\nWho is it for:\nFor individuals who want to include glutathione in their daily wellness routine and prefer a needle-free, convenient option.\n\nHow it works:\nUnlike oral glutathione, which is broken down in the digestive tract, the nasal spray is absorbed through the nasal passages, bypassing digestion. Glutathione is an antioxidant produced naturally in every cell of the body and remains a focus of ongoing research in cellular biology.\n\nKey benefits:\n• Formulated to support daily antioxidant intake\n• Part of a general wellness routine and balanced lifestyle\n• Complements your existing skincare routine\n• A convenient, needle-free daily format\n\n*Dietary supplement. Not a medicine. This product is not intended to diagnose, treat, cure or prevent any disease.\n\nWhat you get:\n• 1 x Glutathione Nasal Spray\n• Convenient, needle-free delivery system\n\nDuration:\nEach bottle provides a ~4–6 week supply, depending on frequency of use (1–2 sprays daily).\n\nWhat to Expect:\nSensations vary between individuals. If you feel unwell, discontinue use and consult a healthcare professional.\n\nShipping:\nWe offer both domestic and international shipping. All orders are processed and dispatched within 1–3 business days once payment is confirmed. You will receive a tracking number via email once shipped.\n\nDelivery times vary by location, courier availability, and customs processing. We do not guarantee delivery dates.\n\n⚠️ Important: For compounded items, dispatch times may be delayed until your order is prepared by the lab.\n\nPlease read our full Shipping Policy available in the website menu.",
+    "images": [
+      "assets/img/products/glutathione-nasal-spray-detox-glow-antioxidant.webp"
+    ],
+    "source": "https://novanad.co.za/products/glutathione-nasal-spray-detox-glow-antioxidant",
+    "short_description": "Glutathione is a tripeptide antioxidant produced naturally in the body and a focus of ongoing research in cellular biology. This nasal spray offers a needle-free way to include glutathione in your daily wellness routine. The nasal format bypasses the digestive tract, where oral glutathione is broken"
+  },
+  {
+    "external_id": "7899682832523",
+    "slug": "novanad-advanced-kit-1000mg-6-week-supply",
+    "name": "NovaNAD+ 1000mg Pen | 333mg/1ml (Single Pen) (Advanced)",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 4250.0,
+    "sale_price": 3950.0,
+    "supplier_sku": null,
+    "description": "NovaNAD+ | 333mg/1ml\n\nDosage: 15 clicks 3-4 times per week\n\n15clicks = 50mg\n\nHow to inject VIDEO\n\nAdvanced NAD+ Protocol\nRecommended Dose: 150–200mg per week\nA higher-frequency dosing schedule for individuals who want a consistent NAD+ routine as part of their broader wellness regimen.\n\nIncludes: 1 x 3ml NovaNAD+ Pen with needles\n\n⚠️ Important Dosing Guidance\n\nNAD+ has a short half-life, which is why this protocol uses smaller, more frequent doses. The suggested schedule is to dose 3–4 times per week.\n\nWith NovaNAD+, you can self-administer NAD+ from the comfort of your home in just minutes, with no clinic visits, no IVs, and no downtime.\n\nNAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every living cell and is involved in cellular energy metabolism. It is a focus of ongoing research in cellular biology, and NovaNAD+ is formulated to support your daily wellness routine.\n\nWhat to Expect with NAD+ Injections\n\nSensations after injection vary between individuals. If you feel unwell, discontinue use and consult a healthcare professional.\n\nTips for a Comfortable Injection\n• Go slow: Injecting more gradually allows the liquid to diffuse at a comfortable pace.\n• Choose a fatty area: Injecting into areas with more subcutaneous fat (like abdomen or outer thigh) helps spread the liquid slowly.\n• Start low, build up:\n• If you’re using the NAD+ Pen → begin with 15 clicks for your first sessions.\n• If you’re using the NAD+ Vial → start with 0.25 ml and increase gradually.\n\n⸻\n\nAbout NAD+:\n\nNAD+ (Nicotinamide Adenine Dinucleotide) is a coenzyme found in every living cell. It takes part in the redox reactions of cellular energy metabolism and serves as a substrate for several enzyme families studied in cellular biology. NAD+ has been a focus of ongoing scientific research for many years.\n\nWhy Subcutaneous (SC) Injections?\n• Steady, measured dosing: small doses on a schedule you control.\n• Convenient: self-administered at home in minutes, with no IV appointments or downtime.\n• Bypasses digestion: subcutaneous injection does not pass through the digestive tract.\n\nQuality\n• Made with NAD+ that is third-party tested for purity and potency.\n\n*Not a medicine. This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "images": [
+      "assets/img/products/novanad-advanced-kit-1000mg-6-week-supply.webp",
+      "assets/img/products/pen-travel-case-gallery.webp"
+    ],
+    "source": "https://novanad.co.za/products/novanad-advanced-kit-1000mg-6-week-supply",
+    "short_description": "A higher-frequency dosing schedule for individuals who want a consistent NAD+ routine as part of their broader wellness regimen."
+  },
+  {
+    "external_id": "7898306740363",
+    "slug": "novanad-pen-2000mg-12-week-supply",
+    "name": "NovaNAD+ Pen 2000mg kit | 333mg/1ml (2 Pen Pack)",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 8500.0,
+    "sale_price": 7600.0,
+    "supplier_sku": null,
+    "description": "NovaNAD+ | 333mg/1ml\n\nDosage: 15 clicks 3-4 times per week\n\n15clicks = 50mg\n\nHow to inject VIDEO\n\nAdvanced NAD+ Protocol\nRecommended Dose: 150–200mg per week\nA higher-frequency dosing schedule for individuals who want a consistent NAD+ routine as part of their broader wellness regimen.\n\nIncludes: 2 x 3ml NovaNAD+ Pens\n\n⚠️ Important Dosing Guidance\n\nNAD+ has a short half-life, which is why this protocol uses smaller, more frequent doses. The suggested schedule is to dose 3–4 times per week.\n\nWith NovaNAD+, you can self-administer NAD+ from the comfort of your home in just minutes, with no clinic visits, no IVs, and no downtime.\n\nNAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every living cell and is involved in cellular energy metabolism. It is a focus of ongoing research in cellular biology, and NovaNAD+ is formulated to support your daily wellness routine.\n\nWhat to Expect with NAD+ Injections\n\nSensations after injection vary between individuals. If you feel unwell, discontinue use and consult a healthcare professional.\n\nTips for a Comfortable Injection\n• Go slow: Injecting more gradually allows the liquid to diffuse at a comfortable pace.\n• Choose a fatty area: Injecting into areas with more subcutaneous fat (like abdomen or outer thigh) helps spread the liquid slowly.\n• Start low, build up:\n• If you’re using the NAD+ Pen → begin with 15 clicks for your first sessions.\n• If you’re using the NAD+ Vial → start with 0.25 ml and increase gradually.\n\n⸻\n\nAbout NAD+:\n\nNAD+ (Nicotinamide Adenine Dinucleotide) is a coenzyme found in every living cell. It takes part in the redox reactions of cellular energy metabolism and serves as a substrate for several enzyme families studied in cellular biology. NAD+ has been a focus of ongoing scientific research for many years.\n\nWhy Subcutaneous (SC) Injections?\n• Steady, measured dosing: small doses on a schedule you control.\n• Convenient: self-administered at home in minutes, with no IV appointments or downtime.\n• Bypasses digestion: subcutaneous injection does not pass through the digestive tract.\n\nQuality\n• Made with NAD+ that is third-party tested for purity and potency.\n\n*Not a medicine. This product is not intended to diagnose, treat, cure or prevent any disease.",
+    "images": [
+      "assets/img/products/novanad-pen-2000mg-12-week-supply.webp",
+      "assets/img/products/pen-travel-case-gallery.webp"
+    ],
+    "source": "https://novanad.co.za/products/novanad-pen-2000mg-12-week-supply",
+    "short_description": "A higher-frequency dosing schedule for individuals who want a consistent NAD+ routine as part of their broader wellness regimen."
+  },
+  {
+    "external_id": "7892979908747",
+    "slug": "glutathione-pen",
+    "name": "Glutathione Pen | 200mg/0.6ml",
+    "category": "Glutathione",
+    "live": false,
+    "regular_price": 2100.0,
+    "sale_price": 1699.0,
+    "supplier_sku": null,
+    "description": "Description:\nGlutathione is a tripeptide antioxidant produced naturally in the body and a focus of ongoing research in cellular biology. This subcutaneous injection pen is formulated to support your daily wellness routine. Unlike oral glutathione, which breaks down in the digestive tract, subcutaneous injection bypasses the gut and delivers glutathione directly into the bloodstream.\n\nHow to use:\nAdminister as a subcutaneous injection. Dose 30–60 clicks per injection, three times per week. Inject into subcutaneous fat (abdomen or outer thigh) and inject slowly for comfort.\n\nWho is it for:\nFor individuals who want to include glutathione in their daily wellness routine and prefer a convenient at-home pen format.\n\nHow it works:\nGlutathione is an antioxidant produced naturally in every cell of the body, where it takes part in normal cellular processes. It remains a focus of ongoing research in cellular biology. This pen delivers glutathione by subcutaneous injection, bypassing the digestive tract.\n\nKey benefits:\n• Formulated to support daily antioxidant intake\n• Part of a general wellness routine and balanced lifestyle\n• Complements your existing skincare routine\n• A convenient at-home format — no clinic visits\n\n*Dietary supplement. Not a medicine. This product is not intended to diagnose, treat, cure or prevent any disease.\n\nWhat you get:\n• 1 x Glutathione Subcutaneous Injection Pen\n• Sterile single-use needles\n• 1 x travel case with reusable ice pack\n\nDuration:\nEach pen typically lasts up to 3 weeks, depending on dosage and frequency (30–60 clicks, three times per week).\n\nWhat to Expect:\nSensations vary between individuals. If you feel unwell, discontinue use and consult a healthcare professional.",
+    "images": [
+      "assets/img/products/glutathione-pen.webp",
+      "assets/img/products/pen-travel-case-gallery.webp"
+    ],
+    "source": "https://novanad.co.za/products/glutathione-pen",
+    "short_description": "Glutathione is a tripeptide antioxidant produced naturally in the body and a focus of ongoing research in cellular biology. This subcutaneous injection pen is formulated to support your daily wellness routine. Unlike oral glutathione, which breaks down in the digestive tract, subcutaneous injection "
+  },
+  {
+    "external_id": "7867915600011",
+    "slug": "wellness-pack-nad-glutathione-l-carnitine",
+    "name": "Wellness Pack (NAD+, Glutathione, L-Carnitine)",
+    "category": "Wellness & energy",
+    "live": false,
+    "regular_price": 5700.0,
+    "sale_price": 4300.0,
+    "supplier_sku": null,
+    "description": "Wellness Stack – Three-Vial Injectable Kit\nNovaNAD⁺ | Glutathione | L-Carnitine\n\nThe Wellness Stack brings together three of our injectable formats in a single kit — NovaNAD⁺, Glutathione, and L-Carnitine — for those building a complete, structured wellness routine at home. Each vial is used independently with its own dosing protocol, and each is independently tested for identity and purity.\n\n1 × 10ml NovaNAD⁺ – NAD+ Vial\n• NAD+ is a coenzyme found in every living cell\n• Involved in cellular energy metabolism\n• A focus of ongoing research in cellular biology\n• Dosed 2–3 times per week (see protocol)\n\n1 × 10ml Glutathione – Tripeptide Antioxidant Vial\n• A tripeptide naturally present in the body's cells\n• Studied for its role in normal cellular antioxidant processes\n• A long-standing subject of research in cellular biology\n• Dosed 2–3 times per week (see protocol)\n\n1 × 10ml L-Carnitine – Amino Acid Derivative Vial\n• An amino acid derivative found naturally in the body\n• Involved in the transport of fatty acids within cells\n• A familiar ingredient in sports and wellness routines\n• Dosed up to 3–5 times per week (see protocol)\n\nWhy Buy Them Together? – One Kit, One Routine\nEach vial has its own role in the kit and its own dosing schedule, so your routine stays simple and your supply stays consistent.\n✔ Three 10ml vials in one kit\n✔ A clear dosing protocol for each compound\n✔ Self-administered at home in minutes\n✔ Independently tested for identity and purity",
+    "images": [
+      "assets/img/products/wellness-pack-nad-glutathione-l-carnitine.webp"
+    ],
+    "source": "https://novanad.co.za/products/wellness-pack-nad-glutathione-l-carnitine",
+    "short_description": "The Wellness Stack brings together three of our injectable formats in a single kit — NovaNAD⁺, Glutathione, and L-Carnitine — for those building a complete, structured wellness routine at home. Each vial is used independently with its own dosing protocol, and each is independently tested for identit"
+  },
+  {
+    "external_id": "7866601406603",
+    "slug": "novanad-sq-10ml-6-pack",
+    "name": "NovaNAD+ (SQ 10ml) 6 Pack",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 11400.0,
+    "sale_price": 9600.0,
+    "supplier_sku": null,
+    "description": "NovaNAD - 10ml Vial | 100mg/ml\n\nHow to draw from a vial\n\nHow to perform an injection\n\nDosage: 0.5ml - 2-3 times per week (Maintenance Phase)\n\nLoading Phase:\n\nDay 1 - 0.2ml\n\nDay 2 - 0.3ml\n\nDay 3 - 0.4ml\n\nDay 4 - 0.5ml\n\nDay 5 - 0.5ml\n\nDay 6 - 0.5ml\n\nDay 7 - Rest\n\nOnce loading is finished continue with Maintenance Phase as explained above.\n\nRecommended dose is 100-150mg/week\n\nThe vial will last approximately 6-10 weeks on maintenance - dose dependant.\n\nImportant!\n• NAD+ has a short half life, which is why this routine uses 2-3 doses per week. With NovaNAD+ you can dose your NAD+ in the convenience of your home and it takes a couple of minutes to complete.\n\nAbout NAD+\n\nNAD+ (Nicotinamide Adenine Dinucleotide) is a coenzyme found in every living cell. It is involved in cellular energy metabolism and other core cellular processes, and it is a focus of ongoing research in cellular biology.\n\nQuality\n• Independently tested for identity and purity\n• 100mg/ml concentration in a 10ml multi-dose vial\n\nWhy the Subcutaneous Vial Format?\n• Self-administered at home in a couple of minutes\n• Flexible, precise measuring with a standard syringe\n• No clinic appointments required\n\nWhat to Expect with NAD+ Injections\n\nSensations during and after injection vary between individuals, and some people notice temporary sensations when starting a new routine. If you feel unwell at any point, discontinue use and consult a healthcare professional.\n\nTips for a More Comfortable Injection\n• Go slow: injecting more gradually is generally more comfortable.\n• Choose a fatty area: inject into areas with more subcutaneous fat (like abdomen or outer thigh).\n• Start low, build up:\n• If you’re using the NAD+ Pen → begin with 15 clicks for your first sessions.\n• If you’re using the NAD+ Vial → start with 0.25 ml and increase gradually.",
+    "images": [
+      "assets/img/products/novanad-sq-10ml-6-pack.webp"
+    ],
+    "source": "https://novanad.co.za/products/novanad-sq-10ml-6-pack",
+    "short_description": "Once loading is finished continue with Maintenance Phase as explained above."
+  },
+  {
+    "external_id": "7866592034955",
+    "slug": "novanad-sq-10ml-x2",
+    "name": "NovaNAD+ (SQ 10ml) 3 Pack",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 5700.0,
+    "sale_price": 4990.0,
+    "supplier_sku": null,
+    "description": "NovaNAD - 10ml Vial | 100mg/ml\n\nHow to draw from a vial\n\nHow to perform an injection\n\nDosage: 0.5ml - 2-3 times per week (Maintenance Phase)\n\nLoading Phase:\n\nDay 1 - 0.2ml\n\nDay 2 - 0.3ml\n\nDay 3 - 0.4ml\n\nDay 4 - 0.5ml\n\nDay 5 - 0.5ml\n\nDay 6 - 0.5ml\n\nDay 7 - Rest\n\nOnce loading is finished continue with Maintenance Phase as explained above.\n\nRecommended dose is 100-150mg/week\n\nThe vial will last approximately 6-10 weeks on maintenance - dose dependant.\n\nImportant!\n• NAD+ has a short half life, which is why this routine uses 2-3 doses per week. With NovaNAD+ you can dose your NAD+ in the convenience of your home and it takes a couple of minutes to complete.\n\nAbout NAD+\n\nNAD+ (Nicotinamide Adenine Dinucleotide) is a coenzyme found in every living cell. It is involved in cellular energy metabolism and other core cellular processes, and it is a focus of ongoing research in cellular biology.\n\nQuality\n• Independently tested for identity and purity\n• 100mg/ml concentration in a 10ml multi-dose vial\n\nWhy the Subcutaneous Vial Format?\n• Self-administered at home in a couple of minutes\n• Flexible, precise measuring with a standard syringe\n• No clinic appointments required\n\nWhat to Expect with NAD+ Injections\n\nSensations during and after injection vary between individuals, and some people notice temporary sensations when starting a new routine. If you feel unwell at any point, discontinue use and consult a healthcare professional.\n\nTips for a More Comfortable Injection\n• Go slow: injecting more gradually is generally more comfortable.\n• Choose a fatty area: inject into areas with more subcutaneous fat (like abdomen or outer thigh).\n• Start low, build up:\n• If you’re using the NAD+ Pen → begin with 15 clicks for your first sessions.\n• If you’re using the NAD+ Vial → start with 0.25 ml and increase gradually.",
+    "images": [
+      "assets/img/products/novanad-sq-10ml-x2.webp"
+    ],
+    "source": "https://novanad.co.za/products/novanad-sq-10ml-x2",
+    "short_description": "Once loading is finished continue with Maintenance Phase as explained above."
+  },
+  {
+    "external_id": "7865461899403",
+    "slug": "nova-biotin-pen-hair-skin-nails",
+    "name": "Nova Biotin Pen | 15mg/0.6ml",
+    "category": "Hair, skin & nails",
+    "live": false,
+    "regular_price": 2500.0,
+    "sale_price": 1990.0,
+    "supplier_sku": null,
+    "description": "Nova Biotin 15mg/0.6ml – Subcutaneous Injection Pen\n\nA pure D-Biotin (Vitamin B7) injection pen, formulated to support your daily beauty and wellness routine.\n\nDosage - 8 clicks 3 x per week.\n\nKey Features:\n• Pure D-Biotin (Vitamin B7) in a pre-filled injection pen\n• A B-complex vitamin involved in fatty acid & amino acid metabolism\n• Widely studied for its role in the biology of hair, skin, and nails\n• Measured click dosing for a consistent weekly routine\n• Subcutaneous delivery with a simple, shallow self-injection\n• Vegan-friendly formulation, independently tested for identity and purity\n\nProduct Overview:\n\nNova Biotin delivers pure D-Biotin (Vitamin B7), independently tested for identity and purity, through a convenient subcutaneous injection pen. The pen format provides measured click dosing, making it simple to keep a consistent weekly routine at home.\n\nBiotin is a B-complex vitamin that assists enzymes involved in the metabolism of fatty acids, amino acids, and glucose. It is widely studied for its role in the biology of hair, skin, and nails.\n\nNova Biotin is designed for anyone who wants to make biotin part of a structured wellness routine—intended for consistent weekly use.\n\nWhy Subcutaneous Biotin?\n• Direct Delivery: Administered into subcutaneous tissue rather than taken orally\n• Measured Dosing: Pre-set click doses support a consistent routine\n• Quick Routine: Three short sessions per week\n• Gentle Self-Injection: Easy, shallow subcutaneous application\n\nWho Is Nova Biotin For?\n• Those who want to include biotin in their beauty and wellness routine\n• People who prefer an injectable format over capsules or gummies\n• Anyone building a consistent, structured weekly routine\n• Biohackers & beauty enthusiasts exploring modern wellness formats\n\nNova Biotin — a considered addition to a modern beauty and wellness routine.",
+    "images": [
+      "assets/img/products/nova-biotin-pen-hair-skin-nails.webp",
+      "assets/img/products/pen-travel-case-gallery.webp"
+    ],
+    "source": "https://novanad.co.za/products/nova-biotin-pen-hair-skin-nails",
+    "short_description": "A pure D-Biotin (Vitamin B7) injection pen, formulated to support your daily beauty and wellness routine."
+  },
+  {
+    "external_id": "7859597770891",
+    "slug": "nova-b12-pen",
+    "name": "Nova B12 Pen | 1mg/0.6ml",
+    "category": "Vitamin B12",
+    "live": true,
+    "regular_price": 1800.0,
+    "sale_price": 1699.0,
+    "supplier_sku": "0",
+    "description": "Description:\nNova B12 is a subcutaneous injection pen delivering methylcobalamin, an active form of vitamin B12. Unlike oral B12 supplements, which rely on gut absorption, Nova B12 bypasses the digestive tract entirely — a simple weekly addition to your general wellness routine.\n\nHow to use:\nAdminister as a subcutaneous injection. Dose 30–60 clicks per injection, once per week. Inject into subcutaneous fat (abdomen or outer thigh), and inject slowly for comfort.\n\nWho is it for:\nNova B12 is designed for anyone adding a B12 product to their wellness routine. It is a popular choice for people following vegan or vegetarian diets who pay attention to their B12 sources, and for those who prefer an injectable format over oral supplements.\n\nHow it works:\nVitamin B12 (methylcobalamin) is a nutrient involved in red blood cell formation, nervous system function, and cellular energy metabolism. Delivered via subcutaneous injection, Nova B12 provides a steady release from the injection site and does not rely on gut absorption, unlike oral forms.\n\nKey benefits:\n• Methylcobalamin, an active form of vitamin B12\n• A nutrient involved in red blood cell formation and nervous system function\n• Involved in cellular energy metabolism\n• Subcutaneous delivery that bypasses the digestive tract\n• Precise click-based dosing for at-home use\n• Vegan-friendly formulation\n\nWhat you get:\n• 1 x Nova B12 Pen (1mg/0.6ml)\n• Sterile single-use needles\n• 1 x travel case with reusable ice pack\n\nWhat to Expect:\nSensations and experiences vary between individuals. Nova B12 is intended as part of a general wellness routine, not to diagnose, treat, cure, or prevent any condition.\n\nIf you feel unwell after an injection, discontinue use and consult a healthcare professional.",
+    "images": [
+      "assets/img/products/nova-b12-sq-pen.webp",
+      "assets/img/products/pen-travel-case-gallery.webp"
+    ],
+    "source": "https://novanad.co.za/products/nova-b12-sq-pen",
+    "short_description": "Click-dosing pen with methylcobalamin, an active form of vitamin B12. Includes needles and a travel case with ice pack."
+  },
+  {
+    "external_id": "7859588726923",
+    "slug": "l-carnitine-pen",
+    "name": "L-Carnitine Pen | 200mg/0.6ml",
+    "category": "L-Carnitine",
+    "live": true,
+    "regular_price": 2300.0,
+    "sale_price": 1699.0,
+    "supplier_sku": null,
+    "description": "Nova L-Carnitine – Subcutaneous Injection Pen\n\nL-Carnitine in a precise click-dosing pen, formulated to fit your training and wellness routine.\n\nDosing: Use 30-60 clicks 3 times a week or pre workout.\n\nTip - inject slowly to reduce any possible burning sensation - the burning is directly related to the speed of the injection.\n\nKey Benefits:\n• L-Carnitine, an Amino Acid Derivative Involved in Cellular Energy Metabolism\n• Takes Part in Transporting Long-Chain Fatty Acids into the Mitochondria\n• Subcutaneous Delivery That Bypasses the Digestive Tract\n• Precise Click-Based Dosing for At-Home Use\n• Stimulant-Free Formulation\n• 200mg/0.6ml Concentration for Consistent, Repeatable Doses\n\nProduct Overview:\n\nNova L-Carnitine delivers L-Carnitine, a naturally occurring amino acid derivative involved in cellular energy metabolism. Within cells, L-Carnitine takes part in transporting long-chain fatty acids into the mitochondria, where they are used in energy production — a mechanism that is a continuing focus of research in exercise and nutrition science.\n\nThis subcutaneous injectable format bypasses the digestive tract, so uptake does not rely on gut absorption. Whether you are building a training routine or a broader wellness regimen, Nova L-Carnitine is designed to fit in with precise, repeatable dosing.\n\nWhy Subcutaneous L-Carnitine?\n• Bypasses Digestion: Delivery does not rely on gut absorption\n• Stimulant-Free: Contains no caffeine or stimulants\n• Precise Dosing: Click-based pen for consistent, repeatable doses\n• Convenient: Takes only a few minutes at home or before training\n\nWho Should Use Nova L-Carnitine?\n• Those adding an L-Carnitine product to their training or wellness routine\n• Gym-goers who prefer an injectable, stimulant-free format\n• People following keto or low-carb diets with an interest in nutrition\n• Anyone curious about cellular energy metabolism and exercise science\n\nNova L-Carnitine — a precise, stimulant-free injectable pen designed to fit your routine.\n\nDosing: Use 30-60 clicks 3 times a week or pre workout.\n\nTip - inject slowly to reduce any possible burning sensation - the burning is directly related to the speed of the injection.",
+    "images": [
+      "assets/img/products/l-carnitine-200mg-ml-pen.webp",
+      "assets/img/products/pen-travel-case-gallery.webp"
+    ],
+    "source": "https://novanad.co.za/products/l-carnitine-200mg-ml-pen",
+    "short_description": "Pre-filled click-dosing pen with stimulant-free L-Carnitine, an amino-acid derivative involved in transporting fatty acids for energy production."
+  },
+  {
+    "external_id": "7857652990091",
+    "slug": "novanad-sq-pen",
+    "name": "NovaNAD+ Pen | 400mg (2.4ml, 100mg/0.6ml) (Starter)",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 2400.0,
+    "sale_price": 1699.0,
+    "supplier_sku": null,
+    "description": "NovaNAD+ | 100mg/0.6ml\n\nDosage: 30 clicks 2-3 times per week\n\nHow to inject VIDEO\n\nTypical dosing schedule: 100-150mg/week\n\n2.4ml 400mg Pen\n\nImportant!\n• NAD+ has a short half-life, which is why dosing is commonly spread over 2-3 sessions per week. With NovaNAD+ you can dose your NAD+ in the convenience of your home and it takes a couple of minutes to complete.\n\nNAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every living cell and a focus of ongoing research in cellular biology. What the science describes:\n\n1. NAD+ is involved in cellular energy metabolism, where cells convert nutrients into ATP\n2. It takes part in redox reactions — the electron-transfer chemistry of the cell\n3. It serves as a substrate for several families of cellular enzymes, including sirtuins and PARPs\n4. NAD+ levels and their role in cell function are an active area of ongoing research\n5. Subcutaneous delivery provides a steady release and does not rely on gut absorption\n\nWhat to Expect with NAD+ Injections\n\nSensations at or after injection vary between individuals, especially when first starting. If you feel unwell, discontinue use and consult a healthcare professional.\n\nTips for a More Comfortable Injection\n• Go slow: Injecting more gradually allows the liquid to diffuse at a comfortable pace.\n• Choose a fatty area: Injecting into areas with more subcutaneous fat (like abdomen or outer thigh) helps spread the liquid slowly.\n• Start low, build up:\n• If you’re using the NAD+ Pen → begin with 15 clicks for your first sessions.\n• If you’re using the NAD+ Vial → start with 0.25 ml and increase as your body adapts.\n\n⸻\n\nAbout NAD+:\n\nNicotinamide adenine dinucleotide (NAD+) is a coenzyme present in every living cell. It is involved in cellular energy metabolism, where it helps shuttle electrons as cells convert nutrients into ATP, and it serves as a substrate for enzyme families studied in cellular biology, including sirtuins and PARPs. Its role in cell function remains a focus of ongoing scientific research.\n\nWhy Subcutaneous (SC) NAD+ Injections?\n• Steady Release: The dose is delivered gradually from the injection site.\n• More Convenient than IVs: Takes a few minutes at home, with minimal downtime.\n• Bypasses the Digestive Tract: Subcutaneous delivery does not rely on gut absorption.\n\nFinal Thoughts\n\nNovaNAD+ is formulated to support your daily wellness routine, with precise click-based dosing you can complete at home in minutes.",
+    "images": [
+      "assets/img/products/novanad-sq-pen.webp",
+      "assets/img/products/pen-travel-case-gallery.webp"
+    ],
+    "source": "https://novanad.co.za/products/novanad-sq-pen",
+    "short_description": "NAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every living cell and a focus of ongoing research in cellular biology. What the science describes:"
+  },
+  {
+    "external_id": "7842560671883",
+    "slug": "nad-blood-spot-test",
+    "name": "NAD+ Blood Spot Test",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 7000.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "NAD Profile\n\nNicotinamide adenine dinucleotide (NAD) and its metabolites are coenzymes involved in cellular energy metabolism and a focus of ongoing research in cellular biology. This profile quantifies NAD and its related metabolites from a blood spot sample.\n\nNAD/NADH Profile\n• NAD (NAD+)\n• NADH\n• NADPH\n• NADP\n• Nicotinamide (NAM)\n• Nicotinic Acid (NA)\n• NAD/NADH Ratio\n• NAD/NADPH Ratio\n• NAD/NADP Index\n\nLC-MS/MS Technology\n\nThe methodology developed for the quantification of NAD, NADH, NADP, NADPH, NA and NAM involves the use of a liquid chromatograph (LC) coupled to a tandem mass spectrometer (MS/MS) operated in triple quadruple mode (QQQ).",
+    "images": [
+      "assets/img/products/nad-blood-spot-test.webp",
+      "assets/img/products/nad-blood-spot-test-2.webp"
+    ],
+    "source": "https://novanad.co.za/products/nad-blood-spot-test",
+    "short_description": "Nicotinamide adenine dinucleotide (NAD) and its metabolites are coenzymes involved in cellular energy metabolism and a focus of ongoing research in cellular biology. This profile quantifies NAD and its related metabolites from a blood spot sample."
+  },
+  {
+    "external_id": "7840603406475",
+    "slug": "nova-b12-vial-5ml",
+    "name": "Nova B12 Vial | 5ml (1mg/ml)",
+    "category": "Vitamin B12",
+    "live": true,
+    "regular_price": 1800.0,
+    "sale_price": 895.0,
+    "supplier_sku": "0",
+    "description": "Nova B12 1mg/ml – Subcutaneous Injection\n\nMethylcobalamin B12, formulated to support your daily wellness routine.\n\nDosage: 0.5-1ml 1x per week\n\nKey Benefits:\n• Methylcobalamin, an Active Form of Vitamin B12\n• A Nutrient Involved in Red Blood Cell Formation\n• Involved in Nervous System Function and Cellular Energy Metabolism\n• Subcutaneous Delivery That Bypasses the Digestive Tract\n• 1mg/ml Methylcobalamin in a 5ml Vial\n• Vegan-Friendly, Methylated Form of B12 (Methylcobalamin)\n\nProduct Overview:\n\nNova B12 1mg/ml delivers methylcobalamin — an active, bioavailable form of vitamin B12 — via subcutaneous injection. Subcutaneous delivery bypasses the digestive tract, so uptake does not rely on gut absorption.\n\nVitamin B12 is a nutrient involved in cellular energy metabolism, nervous system function, and red blood cell formation. Dietary intake varies between individuals, and those following vegan or vegetarian diets often pay particular attention to their B12 sources.\n\nNova B12 is designed to fit easily into a weekly routine — used just 1–2 times per week as part of your general wellness regimen.\n\nWhy Subcutaneous B12?\n• Bypasses Digestion: Delivery does not rely on gut absorption\n• Steady Release: The dose is delivered gradually from the injection site\n• Easy Self-Administration: Gentle, shallow injections you can complete at home in minutes\n• Accurate Dosing: Draw your exact dose with a sterile syringe\n\nWho Should Use Nova B12?\n• Those adding a B12 product to their wellness routine\n• People following vegan or vegetarian diets who pay attention to their B12 sources\n• Those who prefer an injectable format over oral supplements\n• Anyone with an interest in nutrition and cellular energy metabolism\n\nNova B12 — methylcobalamin in a clean, injectable vial, designed to fit into your weekly wellness routine.",
+    "images": [
+      "assets/img/products/nova-b12-subcutaneous-injection-5ml-copy.webp"
+    ],
+    "source": "https://novanad.co.za/products/nova-b12-subcutaneous-injection-5ml-copy",
+    "short_description": "5ml vial of methylcobalamin (vitamin B12) at 1mg/ml. Syringes sold separately."
+  },
+  {
+    "external_id": "7834529267851",
+    "slug": "l-carnitine-vial-50ml",
+    "name": "Nova L-Carnitine 50ml Vial | 200mg/ml",
+    "category": "L-Carnitine",
+    "live": true,
+    "regular_price": 3125.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "Nova L-Carnitine – Subcutaneous Injection\n\nL-Carnitine in an injectable format, formulated to support your daily wellness routine.\n\nDosage: 1ml 3x a week or 1ml before workouts. You can increase to daily administration.\n\nKey Benefits:\n• Amino Acid Derivative involved in the transport of long-chain fatty acids within cells\n• Studied Mechanism — a focus of ongoing research in cellular energy metabolism\n• Injectable Format that bypasses the digestive tract\n• Stimulant-Free formulation\n• 200mg/ml Concentration in a 50ml multi-dose vial\n\nProduct Overview:\n\nNova L-Carnitine contains L-Carnitine, a naturally occurring amino acid derivative that plays a role in transporting long-chain fatty acids into the mitochondria, where cellular energy metabolism takes place. This mechanism is a focus of ongoing research in cellular biology.\n\nThis subcutaneous injectable form is administered without passing through the digestive system. Nova L-Carnitine is formulated to support your daily wellness routine.\n\nWhy Subcutaneous L-Carnitine?\n• Direct Route: Bypasses digestion, entering circulation without passing through the gut\n• Precise Dosing: Measured doses drawn with a sterile syringe\n• Stimulant-Free: Contains no stimulants\n• Routine-Friendly: Simple schedule of three doses per week\n\nWho Should Use Nova L-Carnitine?\n• Adults who want to include L-Carnitine in a daily wellness routine\n• Athletes or gym-goers who prefer an injectable format\n• Those who want precise, measurable dosing\n• People following keto or low-carb diets with an interest in L-Carnitine\n• Anyone building a structured supplement routine\n\nNova L-Carnitine — an injectable option for your daily wellness routine.\n\nThis item is not held in stock and requires compounding upon the order being placed, we will dispatch it as soon as it is available from the lab.",
+    "images": [
+      "assets/img/products/l-carnitine-500mg-ml-50ml.webp"
+    ],
+    "source": "https://novanad.co.za/products/l-carnitine-500mg-ml-50ml",
+    "short_description": "50ml multi-dose vial of stimulant-free L-Carnitine at 200mg/ml. Compounded to order, so allow extra time for dispatch."
+  },
+  {
+    "external_id": "7834311360651",
+    "slug": "nova-biotin-subcutaneous-injection",
+    "name": "Nova Biotin 4ml Vial | 20mg/ml",
+    "category": "Hair, skin & nails",
+    "live": false,
+    "regular_price": 1440.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "Description:\nNova Biotin is a subcutaneous injection of D-Biotin (Vitamin B7). Biotin is an essential B-complex vitamin involved in fatty acid and amino acid metabolism, and it contributes to the maintenance of normal hair and skin. Unlike oral biotin, Nova Biotin bypasses digestion and is formulated to support your daily wellness routine.\n\nHow to use:\nAdminister as a subcutaneous injection. Dose 0.15ml per injection, three times per week. Draw with a sterile syringe, inject into subcutaneous fat (abdomen or outer thigh), and inject slowly for comfort.\n\nWho is it for:\nNova Biotin is intended for adults who want to include biotin (Vitamin B7) in their daily wellness routine, particularly those with an interest in hair, skin, and nail care. It also suits those who prefer an injectable format over oral supplements. Not intended to diagnose, treat, cure, or prevent any disease.\n\nHow it works:\nBiotin (Vitamin B7) is an essential B-complex vitamin involved in fatty acid and amino acid metabolism, helping enzymes convert food into cellular energy. It also contributes to the maintenance of normal hair and skin — roles described in established nutritional science.\n\nKey benefits:\n• Contributes to the maintenance of normal hair and skin\n• Involved in fatty acid and amino acid metabolism\n• Plays a role in normal energy-yielding metabolism\n• D-Biotin (Vitamin B7) in a vegan-friendly formulation\n• Injectable format that bypasses the digestive tract\n• Formulated to support your daily wellness routine\n\nWhat you get:\n• 1 x Nova Biotin Vial (20mg/ml)\n• Sterile syringes for accurate dosing\n• 1 x travel case with reusable ice pack\n\nDuration:\nAt 0.15ml three times per week, one vial typically lasts ~6–7 weeks (dose-dependent).\n\nWhat to Expect:\nResponses to supplementation vary between individuals, and no specific outcome is promised. Sensations after injection also vary between individuals.\n\nIf you feel unwell after use, discontinue and consult a healthcare professional.",
+    "images": [
+      "assets/img/products/nova-biotin-subcutaneous-injection.webp"
+    ],
+    "source": "https://novanad.co.za/products/nova-biotin-subcutaneous-injection",
+    "short_description": "Nova Biotin is a subcutaneous injection of D-Biotin (Vitamin B7). Biotin is an essential B-complex vitamin involved in fatty acid and amino acid metabolism, and it contributes to the maintenance of normal hair and skin. Unlike oral biotin, Nova Biotin bypasses digestion and is formulated to support "
+  },
+  {
+    "external_id": "7834310639755",
+    "slug": "nova-b12-vial-10ml",
+    "name": "Nova B12 10ml Vial | 1mg/ml",
+    "category": "Vitamin B12",
+    "live": true,
+    "regular_price": 1800.0,
+    "sale_price": 1250.0,
+    "supplier_sku": null,
+    "description": "Description:\nNova B12 is a subcutaneous injection delivering methylcobalamin, an active form of vitamin B12. Vitamin B12 is a coenzyme involved in normal red blood cell formation, nervous system function, and energy-yielding metabolism. Unlike oral B12 supplements, Nova B12 bypasses digestion and is formulated to support your daily wellness routine.\n\nHow to use:\nAdminister as a subcutaneous injection. Dose 0.5–1ml per injection, once per week. Draw with a sterile syringe, inject into subcutaneous fat (abdomen or outer thigh), and inject slowly for comfort.\n\nWho is it for:\nNova B12 is intended for adults who want to include vitamin B12 in their daily wellness routine. Vitamin B12 occurs mainly in animal-derived foods, so it is often of interest to people following plant-based diets. It also suits those who prefer an injectable format over oral supplements. Not intended to diagnose, treat, cure, or prevent any disease.\n\nHow it works:\nVitamin B12 (methylcobalamin) is a coenzyme involved in normal red blood cell formation, nervous system function, and energy-yielding metabolism — roles described in established nutritional science. Delivered subcutaneously, Nova B12 enters circulation without passing through the digestive tract.\n\nKey benefits:\n• Coenzyme involved in energy-yielding metabolism\n• Involved in normal red blood cell formation\n• Plays a role in normal nervous system function\n• Methylcobalamin, an active form of vitamin B12\n• Injectable format that bypasses the digestive tract\n• Vegan-friendly formulation\n• Formulated to support your daily wellness routine\n\nWhat you get:\n• 1 x 10ml Nova B12 Vial (1mg/ml) — 10-week supply\n• Sterile syringes for accurate dosing\n• 1 x travel case with reusable ice pack\n\nDuration:\nAt 0.5–1ml per week, a 10ml vial provides approximately 10 weeks of supply.\n\nWhat to Expect:\nResponses to supplementation vary between individuals, and no specific outcome is promised. Sensations after injection also vary between individuals.\n\nIf you feel unwell after use, discontinue and consult a healthcare professional.",
+    "images": [
+      "assets/img/products/nova-b12-subcutaneous-injection-5ml-copy.webp"
+    ],
+    "source": "https://novanad.co.za/products/nova-b12-subcutaneous-injection",
+    "short_description": "10ml vial of methylcobalamin (vitamin B12) at 1mg/ml, with approximately 10 weeks of supply."
+  },
+  {
+    "external_id": "7715367911563",
+    "slug": "glutathione-10ml-subcutaneous-injection",
+    "name": "Glutathione 5ml Vial | 200mg/ml",
+    "category": "Glutathione",
+    "live": false,
+    "regular_price": 1200.0,
+    "sale_price": 550.0,
+    "supplier_sku": null,
+    "description": "Description:\nGlutathione is a naturally occurring tripeptide found in cells throughout the body, where it forms part of the body's antioxidant system — a focus of ongoing research in cellular biology. Unlike oral supplements that are broken down in the digestive tract, subcutaneous injections bypass the gut and deliver glutathione directly into your bloodstream.\n\nHow to use:\nAdminister as a subcutaneous injection. Dose 1ml per injection, three times per week. Draw with a sterile syringe, inject into subcutaneous fat (abdomen or outer thigh), and inject slowly for comfort.\n\nWho is it for:\nSuited to adults who want to include glutathione in their daily wellness routine, and to those who prefer an injectable format over oral supplements. Not intended to diagnose, treat, cure, or prevent any disease.\n\nHow it works:\nGlutathione is naturally produced in every cell and is involved in the body's antioxidant processes, where it interacts with free radicals as part of normal cellular chemistry. Its wider role in cellular biology remains a focus of ongoing research.\n\nKey benefits:\n• Naturally occurring tripeptide found in cells throughout the body\n• Involved in the body's antioxidant processes\n• A focus of ongoing research in cellular biology\n• Injectable format that bypasses the digestive tract\n• Formulated to support your daily wellness routine\n\nWhat you get:\n• 1 x 5ml Glutathione Vial (200mg/ml)\n• Sterile syringes for accurate dosing\n• 1 x travel case with reusable ice pack\n\nDuration:\nWith a dosage of 1ml three times per week, each 5ml vial typically lasts ~1.5 weeks. Multiple vials may be required for extended use.\n\nWhat to Expect:\nResponses to supplementation vary between individuals, and no specific outcome is promised. Sensations after injection also vary between individuals.\n\nIf you feel unwell after use, discontinue and consult a healthcare professional.",
+    "images": [
+      "assets/img/products/glutathione-10ml-subcutaneous-injection-copy.webp"
+    ],
+    "source": "https://novanad.co.za/products/glutathione-10ml-subcutaneous-injection-copy",
+    "short_description": "Glutathione is a naturally occurring tripeptide found in cells throughout the body, where it forms part of the body's antioxidant system — a focus of ongoing research in cellular biology. Unlike oral supplements that are broken down in the digestive tract, subcutaneous injections bypass the gut and "
+  },
+  {
+    "external_id": "7710184734859",
+    "slug": "l-carnitine-vial-10ml",
+    "name": "Nova L-Carnitine Vial | 10ml (200mg/ml)",
+    "category": "L-Carnitine",
+    "live": true,
+    "regular_price": 1900.0,
+    "sale_price": 980.0,
+    "supplier_sku": null,
+    "description": "L-Carnitine Subcutaneous Injection\n\nL-Carnitine in an injectable format, formulated to support your daily wellness routine.\n\nDosage: 1ml 3x a week or 1ml Pre-Workout - you can increase administration to daily.\n\nTip: inject very slowly to avoid a burning sensation that occurs with L-Carnitine\n\nL-Carnitine is an amino acid compound involved in transporting long-chain fatty acids into the mitochondria, where cellular energy metabolism takes place — a process that is a focus of ongoing research in cellular biology. While commonly available in oral form, L-Carnitine is also prepared for subcutaneous administration, a route that bypasses the digestive tract.\n\nKey Benefits:\n• Amino acid compound involved in the transport of long-chain fatty acids within cells\n• A focus of ongoing research in cellular energy metabolism\n• Injectable format that bypasses the digestive tract\n• Stimulant-free formulation\n• 200mg/ml concentration in a 10ml multi-dose vial\n• Simple schedule with practical dosing guidance provided below\n\nWhy Injectable L-Carnitine?\n\nOral L-Carnitine supplements are widely available. The subcutaneous format is a different route of administration: injectable L-Carnitine bypasses the digestive system entirely, entering circulation without passing through the gut.\n\nMany customers choose the injectable format for:\n• Precise, measurable dosing\n• A stimulant-free routine\n• A format that bypasses the digestive tract\n\nWhether you're structuring a training week or building a supplement schedule, L-Carnitine subcutaneous injections can be included as part of a daily wellness routine.\n\nDosage: 1ml 3x a week or 1ml Pre-Workout - you can increase administration to daily.\n\nTip: inject very slowly to avoid a burning sensation that occurs with L-Carnitine",
+    "images": [
+      "assets/img/products/l-carnitine-500mg-ml-10ml-subcutaneous-injection.webp"
+    ],
+    "source": "https://novanad.co.za/products/l-carnitine-500mg-ml-10ml-subcutaneous-injection",
+    "short_description": "10ml multi-dose vial of stimulant-free L-Carnitine at 200mg/ml. Syringes sold separately."
+  },
+  {
+    "external_id": "7707736113291",
+    "slug": "glutathione-10ml",
+    "name": "Glutathione Vial 10ml | 200mg/ml",
+    "category": "Glutathione",
+    "live": false,
+    "regular_price": 1900.0,
+    "sale_price": 999.0,
+    "supplier_sku": null,
+    "description": "Description:\nGlutathione is a tripeptide naturally present in every cell of the body, where it participates in normal antioxidant (redox) processes. It is widely studied in cellular biology and a focus of ongoing research. Unlike oral supplements, which are broken down in the digestive system, subcutaneous injections deliver glutathione directly into the bloodstream.\n\nHow to use:\nAdminister as a subcutaneous injection. Dose 1ml per injection, three times per week. Draw with a sterile syringe, inject into subcutaneous fat (abdomen or outer thigh), and inject slowly for comfort.\n\nWho is it for:\nThis product suits adults who want to include glutathione in a consistent daily wellness routine, in a convenient at-home subcutaneous format.\n\nHow it works:\nGlutathione is a naturally occurring tripeptide found in every cell of the body, where it participates in the body’s normal antioxidant (redox) processes. It remains a focus of ongoing research in cellular biology.\n\nKey benefits:\n• A tripeptide naturally present in every cell of the body\n• Participates in normal cellular antioxidant (redox) processes\n• A focus of ongoing research in cellular biology\n• Delivered directly into the bloodstream via subcutaneous injection\n• Convenient at-home subcutaneous format as part of a wellness routine\n\nWhat you get:\n• 1 x Glutathione Subcutaneous Injection (vial or pre-filled format depending on product option)\n• Sterile syringes for accurate dosing\n• 1 x travel case with reusable ice pack\n\nDuration:\nWith 1ml three times per week, supply duration will depend on the product size (e.g., 5ml or 10ml vial).\n\nWhat to Expect:\nResponses and sensations vary between individuals. Some people report increased urination or digestive changes. If you feel unwell, discontinue use and consult a healthcare professional.\n\nNote: Use as part of a consistent routine. This product is not intended to diagnose, treat, cure, or prevent any disease.",
+    "images": [
+      "assets/img/products/glutathione-10ml.webp"
+    ],
+    "source": "https://novanad.co.za/products/glutathione-10ml",
+    "short_description": "Glutathione is a tripeptide naturally present in every cell of the body, where it participates in normal antioxidant (redox) processes. It is widely studied in cellular biology and a focus of ongoing research. Unlike oral supplements, which are broken down in the digestive system, subcutaneous injec"
+  },
+  {
+    "external_id": "7700876886155",
+    "slug": "novanad-5-week-supply",
+    "name": "NovaNAD+ Vial | 5ml (100mg/ml)",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 998.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "NovaNAD - 5ml Vial | 100mg/ml\n\nDosage: 0.5ml - 2-3 times per week (Maintenance Phase)\n\nLoading Phase:\n\nDay 1 - 0.2ml\n\nDay 2 - 0.3ml\n\nDay 3 - 0.4ml\n\nDay 4 - 0.5ml\n\nDay 5 - 0.5ml\n\nDay 6 - 0.5ml\n\nDay 7 - Rest\n\nOnce loading is finished continue with Maintenance Phase as explained above.\n\nTypical dose is 100-150mg/week\n\nImportant!\n• NAD+ has a short half-life, which is why the schedule is spread across 2-3 doses per week. With NovaNAD+ you can dose your NAD+ in the convenience of your home and it takes a couple of minutes to complete.\n\nAbout NAD+:\n\nNAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every living cell. Here is what to know:\n\n1. It is involved in cellular energy metabolism\n2. It participates in numerous normal cellular processes\n3. NAD+ levels are reported to change with age, which is one reason the molecule is widely studied\n4. It remains a focus of ongoing research in cellular biology\n5. NovaNAD+ is formulated to support your daily wellness routine\n6. Supplied at 100mg/ml for flexible, consistent dosing\n7. Typically dosed 2-3 times per week due to its short half-life\n8. Designed for at-home subcutaneous use\n9. Takes just a few minutes to administer at home\n10. A convenient alternative to clinic-based IV drips\n\nWhat to Expect with NAD+ Injections\n\nSome people notice temporary sensations during or shortly after an injection — especially when first starting. Sensations vary between individuals.\n\nCommonly Reported Sensations\n• A warm “rush” or wave through the body\n• Slight increase in heart rate or shortness of breath\n• Mild clamminess or light nausea\n• Restlessness\n\nIf you feel unwell at any point, discontinue use and consult a healthcare professional.\n\nPractical Tips\n• Go slow: injecting gradually is generally more comfortable.\n• Choose a fatty area: areas with more subcutaneous fat (like the abdomen or outer thigh) are commonly used and help spread the liquid slowly.\n• Start low, build up:\n• If you’re using the NAD+ Pen → begin with 15 clicks for your first sessions.\n• If you’re using the NAD+ Vial → start with 0.25 ml and increase gradually if comfortable.\n\n⸻\n\nNote: sensations vary between individuals. If you feel unwell, discontinue use and consult a healthcare professional.\n\n*5 week supply may vary due to the loading phase.",
+    "images": [
+      "assets/img/products/novanad-5-week-supply.webp"
+    ],
+    "source": "https://novanad.co.za/products/novanad-5-week-supply",
+    "short_description": "Once loading is finished continue with Maintenance Phase as explained above."
+  },
+  {
+    "external_id": "7648601079947",
+    "slug": "revive-nrg3-synapsin",
+    "name": "Revive NRG3 - Synapsin (Cortisol Control)",
+    "category": "Wellness & energy",
+    "live": false,
+    "regular_price": 700.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "REVIVE NRG3\n\nREVIVE NRG3 is a daily wellness formula designed for health-conscious individuals who take a considered approach to their routines. The formula combines two carefully selected ingredients: Ginsenoside Rg3 and Nicotinamide Riboside.\n\nGinsenoside Rg3, also known as Rg3, is a naturally occurring compound found in the roots of the Panax ginseng plant, a botanical used for generations in traditional wellness practices. It is included in REVIVE NRG3 as part of a formula built around:\n• A considered daily wellness routine\n• A stimulant-free approach — no short-term energy spikes\n• Supporting general wellness as part of a healthy lifestyle\n• An ingredient that remains a focus of ongoing research into Panax ginseng and its constituents\n\nNicotinamide Riboside (NR) is a derivative of the B-vitamin niacin (vitamin B3) and a precursor used by the body in pathways involved in the production of NAD+:\n• NAD+ is a coenzyme naturally present in cells\n• It participates in numerous normal cellular processes, including those associated with energy metabolism\n• NR remains a focus of ongoing research in cellular biology\n• Included to complement an active, balanced lifestyle\n\nREVIVE NRG3 is supplied as a convenient once-daily nasal spray.\n\nIt is designed for people who place a premium on their daily routines, including:\n• Professionals navigating demanding workdays\n• Individuals who train consistently\n• Anyone looking for a considered addition to their daily wellness routine\n\nIn Depth Review.\n\nGinsenoside Rg3 is a natural compound found in the roots of the Panax ginseng plant, which has been used for generations as part of traditional wellness practices. It is one of a family of compounds known as ginsenosides, which are studied in plant science and human nutrition research.\n\nNicotinamide Riboside (NR) is a form of vitamin B3. In the body, NR is used in pathways involved in the production of NAD+, a coenzyme that participates in cellular energy metabolism. Both ingredients remain areas of ongoing scientific study.\n\nTogether, these two carefully selected ingredients are combined in a single formula for people looking for a considered addition to their daily wellness routine.\n\nPrice R700\n\nIngredients: Ginsenoside Rg3, Nicotinamide Riboside\n\nDosage: one spray in each nostril daily.\n\nSide effects such as appetite suppression, nausea and irritation in the nose have been reported. Since the product needs to be refrigerated, nasal irritation can often be reduced by keeping the product in your hand to warm it up before spraying. Individual responses vary — if you feel unwell, discontinue use and consult a healthcare professional.\n\nREVIVE NRG3 is a nutritional supplement and is not intended to diagnose, treat, cure or prevent any disease.",
+    "images": [
+      "assets/img/products/revive-nrg3-synapsin.webp"
+    ],
+    "source": "https://novanad.co.za/products/revive-nrg3-synapsin",
+    "short_description": "REVIVE NRG3 is a daily wellness formula designed for health-conscious individuals who take a considered approach to their routines. The formula combines two carefully selected ingredients: Ginsenoside Rg3 and Nicotinamide Riboside."
+  },
+  {
+    "external_id": "7638172008587",
+    "slug": "syringe-kit",
+    "name": "Syringe Kit",
+    "category": "Injection supplies",
+    "live": true,
+    "regular_price": 100.0,
+    "sale_price": null,
+    "supplier_sku": "20",
+    "description": "Add Syringes and Swabs to Your Order\n\nPlease purchase 1 syringe pack per vial you order.\n\nFor hassle-free administration of any injectable, we include the appropriate number of syringes and alcohol swabs based on the quantity ordered.\nFor example, a 10ml NovaNAD vial (20 doses) will be supplied with 30 syringes and swabs.",
+    "images": [
+      "assets/img/products/syringes-and-swab-kit-28.webp",
+      "assets/img/products/syringes-and-swab-kit-28-2.webp"
+    ],
+    "source": "https://novanad.co.za/products/syringes-and-swab-kit-28",
+    "short_description": "Syringes and alcohol swabs for use with vials. Buy one kit per vial."
+  },
+  {
+    "external_id": "7636408041611",
+    "slug": "novanad",
+    "name": "NovaNAD+ Vial | 10ml (100mg/ml) 1000mg",
+    "category": "NAD+",
+    "live": false,
+    "regular_price": 1900.0,
+    "sale_price": null,
+    "supplier_sku": null,
+    "description": "NovaNAD+ – 10ml Vial | 100mg/ml\n\nHow to draw from a vial | How to perform an injection\n\nDosage (Maintenance Phase): 0.5ml – 2–3 times per week\n\nLoading Phase:\n• Day 1 – 0.2ml\n• Day 2 – 0.3ml\n• Day 3 – 0.4ml\n• Day 4 – 0.5ml\n• Day 5 – 0.5ml\n• Day 6 – 0.5ml\n• Day 7 – Rest\n\nAfter loading, continue with Maintenance Phase. Typical dose: 100–150mg/week. Vial lasts ~6–10 weeks on maintenance (dose dependent).\n\nImportant: NAD+ has a short half-life, which is why the schedule is spread across 2–3 doses per week. With NovaNAD+, you can do this at home in just minutes.\n\nAbout NAD+\n\nUnderstanding the Molecule\n• NAD+ (nicotinamide adenine dinucleotide) is a coenzyme found in every living cell\n• It is involved in cellular energy metabolism and other normal cellular processes\n• NAD+ levels are reported to change with age, which is one reason the molecule is widely studied\n• It remains a focus of ongoing research in cellular biology\n• NovaNAD+ is formulated to support your daily wellness routine\n• Independently tested for purity and potency\n• Sterile-filtered and produced under controlled conditions\n• Supplied at 100mg/ml for flexible, consistent dosing at home\n\nWhat to Expect with NAD+ Injections\n\nSome people notice temporary sensations during or shortly after an injection — especially when first starting. Sensations vary between individuals.\n\nCommonly Reported Sensations\n• A warm “rush” or wave through the body\n• Slight increase in heart rate or shortness of breath\n• Mild clamminess or light nausea\n• Restlessness\n\nIf you feel unwell at any point, discontinue use and consult a healthcare professional.\n\nPractical Tips\n• Go slow: injecting gradually is generally more comfortable.\n• Choose a fatty area: areas with more subcutaneous fat (like the abdomen or outer thigh) are commonly used and help spread the liquid slowly.\n• Start low, build up:\n• If you’re using the NAD+ Pen → begin with 15 clicks for your first sessions.\n• If you’re using the NAD+ Vial → start with 0.25 ml and increase gradually if comfortable.\n\n⸻\n\nNote: sensations vary between individuals. If you feel unwell, discontinue use and consult a healthcare professional.\n\nDetailed Analysis (click to expand)\n\nNovaNAD+ – Frequently Asked Questions\n\nWhat is NovaNAD+?\n\nNovaNAD+ is an injectable NAD+ formulation supplied at 100mg/ml for subcutaneous use. NAD+ is a coenzyme involved in cellular energy metabolism, and NovaNAD+ is formulated to support your daily wellness routine. It is independently tested for purity and potency.\n\nHow does NovaNAD+ work?\n\nNAD+ is a coenzyme found in every cell. It is involved in cellular energy metabolism and participates in numerous normal cellular processes, and it remains a focus of ongoing research in cellular biology.\n\nWhy inject instead of taking oral NAD+?\n\nSubcutaneous injection delivers NAD+ without passing through the digestive tract. Many people choose it as a convenient, cost-effective at-home alternative to clinic-based IV drips.\n\nHow often should I take NovaNAD+?\n\nThe suggested schedule is 2–3 doses per week, as NAD+ has a short half-life in the body. Many users start with a short loading phase before moving to a maintenance schedule.\n\nIs NovaNAD+ safe?\n\nNovaNAD+ is sterile-filtered, produced under controlled conditions, and independently tested for purity and potency. Individual responses vary. If you have a medical condition, are pregnant or nursing, or take medication, consult your healthcare provider before use. If you feel unwell, discontinue use and consult a healthcare professional.\n\nHow long until I notice results?\n\nResponses vary between individuals, and NovaNAD+ is not intended to diagnose, treat, cure, or prevent any disease. We suggest following a consistent weekly routine and seeing how it fits into your lifestyle.\n\nHow is NovaNAD+ stored?\n\nStore your NovaNAD+ vial in the refrigerator between 2°C and 8°C (36°F–46°F). Avoid freezing and keep away from direct sunlight. Once opened, use within the recommended time frame.\n\nDo I need a prescription?\n\nRegulations differ by region. Please check the regulations that apply in your location before purchasing.",
+    "images": [
+      "assets/img/products/novanad-5-week-supply.webp"
+    ],
+    "source": "https://novanad.co.za/products/novanad",
+    "short_description": "After loading, continue with Maintenance Phase. Typical dose: 100–150mg/week. Vial lasts ~6–10 weeks on maintenance (dose dependent)."
+  }
+]

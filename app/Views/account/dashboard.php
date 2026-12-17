@@ -28,8 +28,8 @@
 
     <div class="grid grid-3 mt-4">
       <a class="tool-card" href="<?= site_url('quick-order') ?>"><span class="ic"><?= icon('list', 20) ?></span><h3>Quick order pad</h3><p>Restock everything in one screen.</p></a>
-      <a class="tool-card" href="<?= site_url('account/lists') ?>"><span class="ic"><?= icon('repeat', 20) ?></span><h3>Saved lists</h3><p>Reorder a site's usual basket.</p></a>
-      <a class="tool-card" href="<?= site_url('sds') ?>"><span class="ic"><?= icon('file', 20) ?></span><h3>SDS library</h3><p>Keep your chemical register current.</p></a>
+      <a class="tool-card" href="<?= site_url('account/lists') ?>"><span class="ic"><?= icon('repeat', 20) ?></span><h3>Saved lists</h3><p>Reorder your usual basket.</p></a>
+      <a class="tool-card" href="<?= site_url('safe-use') ?>"><span class="ic"><?= icon('shield', 20) ?></span><h3>Safe use &amp; storage</h3><p>Handling pens, vials and needles.</p></a>
     </div>
   </div>
 </div>

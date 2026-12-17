@@ -10,16 +10,16 @@ $isPaid = $order['payment_status'] === 'paid'; ?>
   <style>
     *{box-sizing:border-box} body{font-family:'Public Sans',sans-serif;color:#0F172A;background:#F1F5F9;margin:0;font-size:13px}
     .sheet{max-width:820px;margin:24px auto;background:#fff;padding:48px;border-radius:12px;box-shadow:0 8px 24px rgba(15,23,42,.08)}
-    h1{font-family:Outfit,sans-serif;color:#1B4D3E;margin:0;font-size:28px} .muted{color:#64748B}
-    .top{display:flex;justify-content:space-between;gap:24px;border-bottom:3px solid #8DC63F;padding-bottom:20px;margin-bottom:24px}
+    h1{font-family:Outfit,sans-serif;color:#0B4EA2;margin:0;font-size:28px} .muted{color:#64748B}
+    .top{display:flex;justify-content:space-between;gap:24px;border-bottom:3px solid #D6203A;padding-bottom:20px;margin-bottom:24px}
     .top img{height:70px} .meta td{padding:2px 0 2px 16px} .meta td:first-child{color:#64748B;padding-left:0}
     .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:24px} h4{margin:0 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#64748B}
-    table.items{width:100%;border-collapse:collapse} .items th{text-align:left;background:#1B4D3E;color:#fff;padding:9px 10px;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+    table.items{width:100%;border-collapse:collapse} .items th{text-align:left;background:#0B4EA2;color:#fff;padding:9px 10px;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
     .items td{padding:9px 10px;border-bottom:1px solid #E2E8F0} .r{text-align:right}
-    .totals{width:300px;margin:16px 0 0 auto} .totals td{padding:5px 0} .totals .g td{font-family:Outfit;font-size:18px;color:#1B4D3E;border-top:2px solid #1B4D3E;padding-top:10px;font-weight:700}
+    .totals{width:300px;margin:16px 0 0 auto} .totals td{padding:5px 0} .totals .g td{font-family:Outfit;font-size:18px;color:#0B4EA2;border-top:2px solid #0B4EA2;padding-top:10px;font-weight:700}
     .stamp{display:inline-block;border:2px solid;border-radius:6px;padding:4px 10px;font-weight:700;letter-spacing:.1em;font-size:12px}
     .paid{color:#15803D} .due{color:#B45309} .foot{margin-top:32px;padding-top:16px;border-top:1px solid #E2E8F0;font-size:11.5px;color:#64748B;white-space:pre-line}
-    .bar{max-width:820px;margin:16px auto 0;display:flex;justify-content:flex-end;gap:8px} .bar button{font:600 14px 'Public Sans';background:#1B4D3E;color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
+    .bar{max-width:820px;margin:16px auto 0;display:flex;justify-content:flex-end;gap:8px} .bar button{font:600 14px 'Public Sans';background:#0B4EA2;color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer}
     @media print{body{background:#fff}.sheet{box-shadow:none;margin:0;padding:24px}.bar{display:none}}
     @media(max-width:640px){.sheet{padding:20px}.cols,.top{grid-template-columns:1fr;flex-direction:column}}
   </style>
@@ -29,7 +29,7 @@ $isPaid = $order['payment_status'] === 'paid'; ?>
 <div class="sheet">
   <div class="top">
     <div>
-      <img src="<?= base_url('assets/img/logo.png') ?>" alt="Versatile Products">
+      <img src="<?= base_url('assets/img/logo.png') ?>" alt="<?= esc(setting('store_name'), 'attr') ?>">
       <div style="margin-top:10px"><strong><?= esc(setting('store_name')) ?></strong><br><span class="muted"><?= esc(setting('store_address')) ?><br><?= esc(setting('store_phone')) ?> · <?= esc(setting('store_email')) ?>
       <?php if (setting('company_vat_number')): ?><br>VAT no: <?= esc(setting('company_vat_number')) ?><?php endif ?><?php if (setting('company_reg')): ?> · Reg: <?= esc(setting('company_reg')) ?><?php endif ?></span></div>
     </div>
@@ -70,7 +70,7 @@ $isPaid = $order['payment_status'] === 'paid'; ?>
   </table>
   <?php if (! $isPaid && $order['payment_method'] !== 'payfast'): ?><div class="foot"><strong>Banking details</strong>
 <?= esc(setting('bank_details')) ?></div><?php endif ?>
-  <div class="foot">Thank you for your business. Goods remain the property of <?= esc(setting('store_name')) ?> until paid in full. Safety Data Sheets are available at <?= esc(site_url('sds')) ?>.</div>
+  <div class="foot">Thank you for your business. Goods remain the property of <?= esc(setting('store_name')) ?> until paid in full.</div>
 </div>
 </body>
 </html>

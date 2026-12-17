@@ -5,7 +5,7 @@ $base = $category ? site_url('shop/category/' . $category['slug']) : site_url('s
 $qs = static function (array $over = []) use ($filters) {
     $q = array_filter(array_merge([
         'q' => $filters['q'], 'sort' => $filters['sort'] !== 'popular' ? $filters['sort'] : null, 'min' => $filters['min'], 'max' => $filters['max'],
-        'in_stock' => $filters['in_stock'] ? 1 : null, 'concentrate' => $filters['concentrate'] ? 1 : null,
+        'in_stock' => $filters['in_stock'] ? 1 : null,
     ], $over), static fn ($v) => $v !== null && $v !== '' && $v !== false);
     return $q ? '?' . http_build_query($q) : '';
 };
@@ -14,7 +14,7 @@ $qs = static function (array $over = []) use ($filters) {
   <div class="page-head">
     <?= view('partials/crumbs', ['items' => $category ? ['Shop' => site_url('shop'), $category['name'] => null] : ['Shop' => null]]) ?>
     <h1><?= esc($title) ?></h1>
-    <p><?= esc($category['description'] ?? 'Commercial cleaning chemicals in every size from 400ml bottles to 25L drums. Volume pricing applies automatically in your cart.') ?></p>
+    <p><?= esc($category['description'] ?? 'Pens, vials, bundles and injection supplies.') ?></p>
   </div>
 
   <div class="shop-layout">
@@ -40,16 +40,15 @@ $qs = static function (array $over = []) use ($filters) {
           </div>
         </div>
         <div class="filter-block">
-          <h4>Product type</h4>
-          <label class="check"><input type="checkbox" name="concentrate" value="1" <?= $filters['concentrate'] ? 'checked' : '' ?> data-autosubmit> Concentrates (dilute for use)</label>
+          <h4>Availability</h4>
           <label class="check"><input type="checkbox" name="in_stock" value="1" <?= $filters['in_stock'] ? 'checked' : '' ?> data-autosubmit> In stock only</label>
         </div>
         <button class="btn btn-primary btn-sm btn-block" type="submit"><?= icon('filter', 15) ?> Apply filters</button>
         <a href="<?= $base ?>" class="btn btn-ghost btn-sm btn-block mt-1">Clear all</a>
       </form>
       <div class="card-tint mt-3" style="padding:18px">
-        <strong style="color:var(--brand)">Buying for several sites?</strong>
-        <p class="small muted mt-1 mb-2">Use the quick order pad to add every product and size in one go.</p>
+        <strong style="color:var(--brand)">Know what you need?</strong>
+        <p class="small muted mt-1 mb-2">Add several products at once with the quick order pad.</p>
         <a href="<?= site_url('quick-order') ?>" class="link-arrow">Quick order pad <?= icon('arrow-right', 14) ?></a>
       </div>
     </aside>
@@ -63,7 +62,6 @@ $qs = static function (array $over = []) use ($filters) {
         <form method="get" action="<?= $base ?>">
           <?php foreach (['q', 'min', 'max'] as $k): if ($filters[$k] !== ''): ?><input type="hidden" name="<?= $k ?>" value="<?= esc($filters[$k], 'attr') ?>"><?php endif; endforeach ?>
           <?php if ($filters['in_stock']): ?><input type="hidden" name="in_stock" value="1"><?php endif ?>
-          <?php if ($filters['concentrate']): ?><input type="hidden" name="concentrate" value="1"><?php endif ?>
           <label for="sort-select" class="sr-only">Sort by</label>
           <select id="sort-select" name="sort" class="select">
             <?php foreach (['popular' => 'Most popular', 'price_asc' => 'Price: low to high', 'price_desc' => 'Price: high to low', 'name' => 'Name A–Z', 'newest' => 'Newest', 'rating' => 'Top rated'] as $k => $v): ?>
@@ -77,7 +75,6 @@ $qs = static function (array $over = []) use ($filters) {
       if ($filters['q']) $chips['“' . $filters['q'] . '”'] = $base . $qs(['q' => null]);
       if ($filters['min'] !== '') $chips['From R' . $filters['min']] = $base . $qs(['min' => null]);
       if ($filters['max'] !== '') $chips['Up to R' . $filters['max']] = $base . $qs(['max' => null]);
-      if ($filters['concentrate']) $chips['Concentrates'] = $base . $qs(['concentrate' => null]);
       if ($filters['in_stock']) $chips['In stock'] = $base . $qs(['in_stock' => null]);
       if ($chips): ?>
         <div class="active-filters">

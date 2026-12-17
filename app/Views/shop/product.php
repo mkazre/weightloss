@@ -53,7 +53,7 @@ $sizes = array_map(static fn ($o) => $o['label'], array_filter($priced['options'
           <span class="price-was" id="pdp-was" <?= $price['regular_price'] > $price['unit_price'] ? '' : 'hidden' ?>><?= $price['regular_price'] > $price['unit_price'] ? money($price['regular_price']) : '' ?></span>
           <span class="per-l" id="pdp-per-l"><?= $price['litres'] ? money($price['unit_price'] / $price['litres']) . ' / litre' : '' ?></span>
         </div>
-        <div class="pdp-sub"><?= setting('prices_include_vat', 1) ? 'Incl. ' . (float) setting('vat_rate', 15) . '% VAT' : 'Excl. VAT' ?> · Selected: <strong id="pdp-label"><?= esc($price['label'] ?: 'Standard') ?></strong></div>
+        <div class="pdp-sub"><?= setting('prices_include_vat', 1) ? 'Incl. ' . (float) setting('vat_rate', 15) . '% VAT' : 'Excl. VAT' ?><span<?= $p['option_count'] > 1 ? '' : ' hidden' ?>> · Selected: <strong id="pdp-label"><?= esc($price['label'] ?: 'Standard') ?></strong></span></div>
 
         <?php foreach ($p['variants'] as $v): if (! $v['options']) continue; ?>
           <div class="opt-group" role="radiogroup" aria-label="<?= esc($typeLabels[$v['type']] ?? ucfirst($v['type']), 'attr') ?>">
@@ -92,10 +92,6 @@ $sizes = array_map(static fn ($o) => $o['label'], array_filter($priced['options'
           </div>
         <?php endif ?>
 
-        <?php if ($p['is_concentrate']): ?>
-          <div class="pill mb-2"><?= icon('droplet', 13) ?> Concentrate — dilutes for use<?= $p['dilution_min'] ? ' (1:' . $p['dilution_min'] . ' to 1:' . $p['dilution_max'] . ')' : '' ?></div>
-        <?php endif ?>
-
         <div class="buy-row">
           <div class="qty" aria-label="Quantity">
             <button type="button" data-qty="down" aria-label="Decrease quantity"><?= icon('minus', 16) ?></button>
@@ -119,7 +115,7 @@ $sizes = array_map(static fn ($o) => $o['label'], array_filter($priced['options'
           <input type="hidden" name="product_id" value="<?= $p['id'] ?>">
           <input type="hidden" name="option_id" id="oos-option" value="<?= (int) $price['priced_option_id'] ?>">
           <strong>This option is out of stock.</strong> Get an email the moment it's back.
-          <div class="input-group mt-1"><input class="input input-sm" type="email" name="email" value="<?= esc($user['email'] ?? '', 'attr') ?>" placeholder="you@company.co.za" required><button class="btn btn-primary btn-sm" type="submit">Notify me</button></div>
+          <div class="input-group mt-1"><input class="input input-sm" type="email" name="email" value="<?= esc($user['email'] ?? '', 'attr') ?>" placeholder="you@example.co.za" required><button class="btn btn-primary btn-sm" type="submit">Notify me</button></div>
         </form>
       </div>
 
@@ -132,32 +128,9 @@ $sizes = array_map(static fn ($o) => $o['label'], array_filter($priced['options'
           <?= csrf_field() ?><input type="hidden" name="product_id" value="<?= $p['id'] ?>">
           <button type="submit" class="<?= $inCompare ? 'is-on' : '' ?>" data-compare-id="<?= $p['id'] ?>"><?= icon('compare', 16) ?> Compare</button>
         </form>
-        <a href="<?= site_url('sds/' . $p['id']) ?>"><?= icon('download', 16) ?> Download SDS</a>
+        <?php if ($p['sds_file_path']): ?><a href="<?= site_url('leaflet/' . $p['id']) ?>"><?= icon('download', 16) ?> Product leaflet</a><?php endif ?>
         <a href="<?= site_url('quote') ?>"><?= icon('clipboard', 16) ?> Bulk quote</a>
       </div>
-
-      <?php if ($p['is_concentrate'] && $p['dilution_min']): ?>
-        <div class="dil-widget">
-          <h4><?= icon('calculator', 17) ?> What does this make?</h4>
-          <div class="row">
-            <div>
-              <label for="dil-ratio">Dilution ratio <strong id="dil-ratio-v" style="color:#fff">1:<?= (int) $p['dilution_min'] ?></strong></label>
-              <input type="range" id="dil-ratio" min="<?= (int) $p['dilution_min'] ?>" max="<?= (int) $p['dilution_max'] ?>" step="1" value="<?= (int) $p['dilution_min'] ?>">
-            </div>
-            <div>
-              <label for="dil-bucket">Bucket / bottle size</label>
-              <select id="dil-bucket" class="select input-sm" style="background-color:#fff">
-                <option value="0.75">750ml trigger spray</option><option value="5" selected>5L bucket</option><option value="10">10L bucket</option><option value="20">20L mop trolley</option>
-              </select>
-            </div>
-          </div>
-          <div class="dil-out">
-            <div><strong id="dil-made">—</strong><span>ready-to-use solution</span></div>
-            <div><strong id="dil-cpl">—</strong><span>cost per diluted litre</span></div>
-            <div><strong id="dil-dose">—</strong><span>concentrate per fill</span></div>
-          </div>
-        </div>
-      <?php endif ?>
 
       <div class="ship-est" data-ship-est="product">
         <div class="flex between flex-wrap">
@@ -169,14 +142,14 @@ $sizes = array_map(static fn ($o) => $o['label'], array_filter($priced['options'
             <?php endforeach ?>
           </select>
         </div>
-        <div class="out">Same-day dispatch on orders before 1pm. Or collect free from our warehouse.</div>
+        <div class="out">Orders normally leave within 1 to 3 business days after payment.</div>
       </div>
 
       <div class="assure">
         <div><?= icon('shield', 18) ?> Secure checkout</div>
         <div><?= icon('repeat', 18) ?> Damaged stock replaced</div>
-        <div><?= icon('file', 18) ?> SDS &amp; COA on request</div>
-        <div><?= icon('credit-card', 18) ?> 30-day business accounts</div>
+        <div><?= icon('file', 18) ?> Adults 18 and over only</div>
+        <div><?= icon('credit-card', 18) ?> Card, Instant EFT or bank transfer</div>
       </div>
     </div>
   </div>
@@ -185,29 +158,25 @@ $sizes = array_map(static fn ($o) => $o['label'], array_filter($priced['options'
     <div class="tabs" role="tablist">
       <button type="button" class="is-active" data-tab="desc" role="tab" aria-selected="true">Description</button>
       <button type="button" data-tab="usage" role="tab">How to use</button>
-      <button type="button" data-tab="safety" role="tab">Safety &amp; SDS</button>
+      <button type="button" data-tab="safety" role="tab">Safety</button>
       <button type="button" data-tab="specs" role="tab">Specifications</button>
       <button type="button" data-tab="reviews" role="tab">Reviews (<?= count($reviews) ?>)</button>
     </div>
     <div class="tab-panel is-active prose" id="desc" role="tabpanel"><p><?= nl2br(esc($p['long_description'] ?: $p['short_description'])) ?></p></div>
     <div class="tab-panel prose" id="usage" role="tabpanel">
       <p><?= nl2br(esc($p['usage_instructions'] ?: 'Follow the directions on the product label.')) ?></p>
-      <?php if ($p['is_concentrate'] && $p['dilution_min']): ?>
-        <p><strong>Recommended dilution:</strong> 1:<?= (int) $p['dilution_min'] ?> (heavy soiling) to 1:<?= (int) $p['dilution_max'] ?> (light, routine cleaning). <a href="<?= site_url('tools/dilution-calculator?product=' . $p['id']) ?>">Open the full dilution calculator →</a></p>
-      <?php endif ?>
     </div>
     <div class="tab-panel prose" id="safety" role="tabpanel">
-      <div class="alert alert-warn"><?= icon('alert', 18) ?><div><?= nl2br(esc($p['safety_info'] ?: 'Refer to the Safety Data Sheet before use.')) ?></div></div>
-      <a href="<?= site_url('sds/' . $p['id']) ?>" class="btn btn-outline"><?= icon('download', 16) ?> <?= $p['sds_file_path'] ? 'Download Safety Data Sheet (PDF)' : 'Request the Safety Data Sheet' ?></a>
+      <div class="alert alert-warn"><?= icon('alert', 18) ?><div><?= nl2br(esc($p['safety_info'] ?: 'Speak to a healthcare professional before use.')) ?></div></div>
+      <?php if ($p['sds_file_path']): ?><a href="<?= site_url('leaflet/' . $p['id']) ?>" class="btn btn-outline"><?= icon('download', 16) ?> Download product leaflet (PDF)</a><?php endif ?>
+      <p><a href="<?= site_url('safe-use') ?>">Read the safe use and storage guide</a></p>
     </div>
     <div class="tab-panel" id="specs" role="tabpanel">
       <table class="spec-table">
         <tr><th>Category</th><td><?= esc($p['category_name']) ?></td></tr>
         <tr><th>Product code</th><td><?= esc($p['sku'] ?: '—') ?></td></tr>
-        <tr><th>Available sizes</th><td><?= $sizes ? esc(implode(', ', $sizes)) : '—' ?></td></tr>
-        <tr><th>Price range</th><td><?= money($p['min_price']) ?><?= $p['max_price'] > $p['min_price'] ? ' – ' . money($p['max_price']) : '' ?></td></tr>
-        <tr><th>Concentrate</th><td><?= $p['is_concentrate'] ? 'Yes' . ($p['dilution_min'] ? ' — 1:' . $p['dilution_min'] . ' to 1:' . $p['dilution_max'] : '') : 'No — ready to use' ?></td></tr>
-        <tr><th>Safety Data Sheet</th><td><?= $p['sds_file_path'] ? 'Available for download' : 'Available on request' ?></td></tr>
+        <?php if ($sizes): ?><tr><th>Available sizes</th><td><?= esc(implode(', ', $sizes)) ?></td></tr><?php endif ?>
+        <tr><th>Price</th><td><?= money($p['min_price']) ?><?= $p['max_price'] > $p['min_price'] ? ' – ' . money($p['max_price']) : '' ?></td></tr>
       </table>
     </div>
     <div class="tab-panel" id="reviews" role="tabpanel">
@@ -286,7 +255,7 @@ foreach (($priced['options'] ?? []) as $o) {
         'priceCurrency' => 'ZAR', 'availability' => ($o['stock_qty'] === null || $o['stock_qty'] > 0) ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', 'url' => $p['url']];
 }
 $ld = ['@context' => 'https://schema.org', '@type' => 'Product', 'name' => $p['name'], 'description' => $p['short_description'], 'sku' => $p['sku'],
-    'image' => media_url($p['image_path']), 'brand' => ['@type' => 'Brand', 'name' => 'Versatile Products'], 'category' => $p['category_name'],
+    'image' => media_url($p['image_path']), 'brand' => ['@type' => 'Brand', 'name' => 'NovaNAD+'], 'category' => $p['category_name'],
     'offers' => $offers ?: ['@type' => 'Offer', 'price' => number_format($p['min_price'], 2, '.', ''), 'priceCurrency' => 'ZAR']];
 if ($p['rating_count']) $ld['aggregateRating'] = ['@type' => 'AggregateRating', 'ratingValue' => $p['rating_avg'], 'reviewCount' => $p['rating_count']];
 echo json_encode($ld, JSON_UNESCAPED_SLASHES);

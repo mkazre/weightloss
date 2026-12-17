@@ -61,7 +61,7 @@ class BulkPricingController extends AdminController
         Settings::set('bundle_min_items', (string) max(2, (int) ($in['bundle_min_items'] ?? 3)));
         Settings::set('bundle_max_lines', (string) max(3, min(60, (int) ($in['bundle_max_lines'] ?? 20))));
         Settings::set('bundle_stack_volume', empty($in['bundle_stack_volume']) ? '0' : '1');
-        Settings::set('bundle_headline', mb_substr(trim((string) ($in['bundle_headline'] ?? '')) ?: 'Build your own cleaning package', 0, 120));
+        Settings::set('bundle_headline', mb_substr(trim((string) ($in['bundle_headline'] ?? '')) ?: 'Build your own wellness bundle', 0, 120));
         log_activity('settings.bulk_bundles', 'settings');
         return redirect()->to('admin/bulk-pricing')->with('success', 'Bulk pricing and bundle settings saved.');
     }

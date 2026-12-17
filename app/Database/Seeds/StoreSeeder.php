@@ -2,12 +2,11 @@
 
 namespace App\Database\Seeds;
 
-use App\Libraries\Catalog;
 use CodeIgniter\Database\Seeder;
 
 /**
- * Production seed: settings, categories, the 8-product catalogue (prices from the
- * live WooCommerce export), shipping zones, starter coupons and the first admin.
+ * Production seed: settings, categories, the supplier catalogue (catalogue.json, taken from
+ * novanad.co.za), shipping zones, starter coupons and the first admin. Adds only what is missing.
  *   php spark db:seed StoreSeeder
  */
 class StoreSeeder extends Seeder
@@ -21,13 +20,13 @@ class StoreSeeder extends Seeder
 
         // ---------------- settings ----------------
         $settings = [
-            'store_name'              => 'Versatile Products',
-            'store_tagline'           => 'Commercial cleaning chemicals and dosing systems for South African businesses.',
-            'store_email'             => 'sales@versatileproducts.co.za',
-            'admin_notify_email'      => 'sales@versatileproducts.co.za',
+            'store_name'              => 'Weightloss Store',
+            'store_tagline'           => 'Weight-management and metabolic wellness products, delivered across South Africa.',
+            'store_email'             => 'sales@example.co.za',
+            'admin_notify_email'      => 'sales@example.co.za',
             'store_phone'             => '+27 (0)00 000 0000',
             'store_whatsapp'          => '',
-            'store_address'           => 'Add warehouse / showroom address, Gauteng',
+            'store_address'           => 'Add your business address',
             'store_hours'             => 'Mon–Fri, 08:00–17:00',
             'company_reg'             => '',
             'company_vat_number'      => '',
@@ -37,9 +36,9 @@ class StoreSeeder extends Seeder
             'free_shipping_threshold' => '2500',
             'min_order_amount'        => '0',
             'allow_backorders'        => '0',
-            'order_prefix'            => 'VP',
-            'promo_bar'               => 'Free delivery on orders over R2,500 (Gauteng metro) · Safety Data Sheets available on every product',
-            'volume_pricing_enabled'  => '1',
+            'order_prefix'            => 'WL',
+            'promo_bar'               => 'Adults 18+ only · Speak to a healthcare professional before using any injectable product',
+            'volume_pricing_enabled'  => '0', // off until your wholesale margins are known,
             'volume_tiers'            => json_encode([
                 ['min_qty' => 6, 'percent' => 5],
                 ['min_qty' => 12, 'percent' => 8],
@@ -47,17 +46,14 @@ class StoreSeeder extends Seeder
             ]),
             'payment_payfast_enabled' => '1',
             'payment_eft_enabled'     => '1',
-            'payment_account_enabled' => '1',
-            'payment_cod_enabled'     => '1',
+            'payment_account_enabled' => '0',
+            'payment_cod_enabled'     => '0',
             'payfast_sandbox'         => '1',
             'payfast_merchant_id'     => '',
             'payfast_merchant_key'    => '',
             'payfast_passphrase'      => '',
-            'bank_details'            => "Bank: [Bank name]\nAccount name: Versatile Products\nAccount no: [0000000000]\nBranch code: [000000]\nReference: your order number",
-            'collect_address'         => 'Add warehouse collection address',
-            'stat_years'              => '15+',
-            'stat_accounts'           => '500+',
-            'stat_provinces'          => '9',
+            'bank_details'            => "Bank: [Bank name]\nAccount name: [Account name]\nAccount no: [0000000000]\nBranch code: [000000]\nReference: your order number",
+            'collect_address'         => '', // collection is offered at checkout once this is filled in,
             'social_facebook'         => '',
             'social_instagram'        => '',
             'social_linkedin'         => '',
@@ -69,105 +65,75 @@ class StoreSeeder extends Seeder
             }
         }
 
+        // Fresh database only: the bundle builder's default 5-15% discounts stay off until margins are known.
+        if (! $this->db->table('products')->countAllResults()) {
+            $this->db->table('settings')->where('name', 'bundle_enabled')->update(['value' => '0']);
+            $this->db->table('settings')->where('name', 'bundle_headline')->update(['value' => 'Build your own bundle']);
+        }
+
         // ---------------- categories ----------------
+        // The last group is hidden: not weight-related, switch on in Admin > Categories / Products if wanted.
         $cats = [
-            ['Surface & multi-purpose cleaners', 'spray', 'Everyday cleaners for floors, counters, fittings and most sealed surfaces.'],
-            ['Disinfectants & sanitisers', 'shield', 'Bleach and disinfecting products for hygiene-critical areas.'],
-            ['Degreasers & industrial solvents', 'wrench', 'Heavy-duty degreasers for kitchens, workshops and plant floors.'],
-            ['Dishwashing & kitchen chemicals', 'utensils', 'Dish washing liquids and kitchen chemicals for commercial and home use.'],
-            ['Personal & hygiene care', 'hand', 'Bulk shampoo and personal hygiene products for refill dispensers.'],
+            ['L-Carnitine', 'zap', 'L-Carnitine pens and vials. An amino-acid derivative involved in transporting fatty acids for energy production.', 1],
+            ['MICC metabolic support', 'flask', 'Methionine, inositol, choline and vitamin B12 in a pre-mixed weekly pen.', 1],
+            ['Vitamin B12', 'droplet', 'Methylcobalamin pens and vials. B12 is involved in normal energy metabolism.', 1],
+            ['Weight-management bundles', 'box', 'Products that are commonly used together, at a lower combined price.', 1],
+            ['Injection supplies', 'shield', 'Pen needles, syringes, swabs, sharps bins and cooler cases.', 1],
+            ['NAD+', 'sparkles', 'NAD+ pens, vials and testing.', 0],
+            ['Glutathione', 'sparkles', 'Glutathione pens, vials and nasal spray.', 0],
+            ['Hair, skin & nails', 'sparkles', 'Biotin and copper peptide products.', 0],
+            ['Wellness & energy', 'sparkles', 'Wellness bundles and nasal sprays.', 0],
         ];
         $catIds = [];
-        foreach ($cats as $i => [$name, $icon, $desc]) {
+        foreach ($cats as $i => [$name, $icon, $desc, $active]) {
             $slug = url_title($name, '-', true);
             $row  = $this->db->table('categories')->where('slug', $slug)->get()->getRowArray();
             if (! $row) {
-                $this->db->table('categories')->insert(['name' => $name, 'slug' => $slug, 'icon' => $icon, 'description' => $desc, 'sort_order' => $i, 'is_active' => 1, 'created_at' => $now, 'updated_at' => $now]);
+                $this->db->table('categories')->insert(['name' => $name, 'slug' => $slug, 'icon' => $icon, 'description' => $desc, 'sort_order' => $i, 'is_active' => $active, 'created_at' => $now, 'updated_at' => $now]);
                 $catIds[$name] = (int) $this->db->insertID();
             } else {
                 $catIds[$name] = (int) $row['id'];
             }
         }
 
-        // ---------------- products ----------------
-        $std  = [['1L', 40.25], ['2L', 72.45], ['5L', 152.95], ['20L', 563.50], ['25L', 724.50]];
-        $wide = [['400ml', 24.47], ['750ml', 31.80], ['1L', 37.03], ['2L', 64.40], ['5L', 104.65], ['20L', 287.50], ['25L', 402.50]];
-        $concentrateUse = "Dilute with clean water before use. Start at the weaker ratio for routine cleaning and increase strength for heavy soiling. Apply with a mop, cloth or trigger spray, allow a short contact time, then wipe or rinse.";
-        $generalSafety  = "Keep out of reach of children. Avoid contact with eyes; if contact occurs rinse thoroughly with water. Do not mix with other chemicals. Store closed, upright and out of direct sunlight. Refer to the Safety Data Sheet for full handling information.";
+        // ---------------- products (supplier catalogue) ----------------
+        $safety = "For adults 18 and over. Not intended to diagnose, treat, cure or prevent any disease. Speak to a healthcare professional before use, especially if you are pregnant, breastfeeding, have a medical condition or take other medicine.\n\n"
+            . 'If you feel unwell after use, stop and get medical help.';
+        $injectable = "Follow the directions supplied with the product and the advice of your healthcare professional.\n\n"
+            . "• Wash your hands and clean the skin with an alcohol swab first.\n"
+            . "• Do not use if the solution is cloudy, discoloured or contains particles.\n"
+            . "• Use a new sterile needle every time and rotate injection sites.\n"
+            . "• Put used needles straight into a sharps bin.\n\n"
+            . 'Storage: keep pens and vials refrigerated between 2 and 8 °C, upright and out of direct sunlight. Do not freeze. Check the expiry date before use.';
 
-        $products = [
-            ['Pine Gel', 'pine-gel', 'Surface & multi-purpose cleaners', null, true, [10, 50], 'a.jpg', $std,
-                'Thick pine gel cleaner with disinfecting action for floors, drains and bathrooms.',
-                'Pine Gel is a thick, clingy gel formula built for floors, drains, toilets and bathroom surfaces where a standard liquid runs off too fast. Dilutes down for routine mopping or applies near-neat for stronger disinfecting jobs, leaving the classic pine scent behind. Sold in sizes from 1L bottles up to 25L drums for high-volume sites.', '987495844'],
-            ['Hair Shampoo', 'hair-shampoo', 'Personal & hygiene care', null, false, null, 'b.jpg',
-                [['1L', 32.20], ['2L', 48.30], ['5L', 104.65], ['20L', 405.80], ['25L', 515.20]],
-                'Everyday hair shampoo supplied in bulk sizes for salons, gyms and hospitality.',
-                "A general-purpose hair shampoo supplied in bulk refill sizes, suited to gyms, hospitality back-of-house, salons and any site refilling shower dispensers regularly. Available from 1L bottles through to 25L drums to match the site's refill volume.", '987495851'],
-            ['General Purpose Cleaner', 'general-purpose-cleaner', 'Surface & multi-purpose cleaners', 'Bestseller', true, [20, 80], 'c.jpg',
-                [['1L', 48.30], ['2L', 88.55], ['5L', 104.65], ['20L', 418.60], ['25L', 507.15]],
-                'All-round surface cleaner concentrate for daily cleaning across most sealed surfaces.',
-                'A general purpose cleaner concentrate for everyday use on floors, counters and fittings across offices, retail and hospitality sites. Dilutes to stretch a single container across routine cleaning, keeping cost-per-litre down on larger sites. Supplied from 1L up to 25L drums.', '987495858'],
-            ['Degreaser Regular', 'degreaser-regular', 'Degreasers & industrial solvents', null, true, [10, 40], 'd.jpg',
-                [['1L', 40.25], ['2L', 64.40], ['5L', 144.90], ['20L', 547.40], ['25L', 644.00]],
-                'Everyday degreaser concentrate for kitchens, workshops and plant floors.',
-                'An everyday degreaser concentrate for cutting through grease build-up in kitchens, workshops and around machinery. Dilutes for routine use or applies stronger for tougher jobs, then rinses clean without leaving an oily residue behind. Sized from 1L bottles to 25L drums.', '987495865'],
-            ['Dish Washing Liquid Regular', 'dish-washing-liquid-regular', 'Dishwashing & kitchen chemicals', 'Bestseller', false, null, 'e.jpg', $wide,
-                'Everyday dish washing liquid for commercial and household kitchens.',
-                'A reliable everyday dish washing liquid for commercial kitchens and households alike, cutting through food grease on crockery, pots and utensils. Available in the widest size range in the catalogue, from a 400ml bottle for home use up to a 25L drum for commercial kitchens.', '987495872'],
-            ['Versatile All Purpose Cleaner', 'versatile-all-purpose-cleaner', 'Surface & multi-purpose cleaners', 'Bestseller', true, [20, 100], '1.jpg', $wide,
-                'Our flagship all purpose cleaner, for everyday cleaning across the whole site.',
-                'Versatile All Purpose Cleaner is our flagship everyday cleaner, built to handle most sealed surfaces around a site without needing a separate product for every room. Supplied across the widest size range, from a 400ml bottle for small teams up to a 25L drum for larger facilities.', '987495885'],
-            ['Versatile Multi Purpose Cleaner', 'versatile-multi-purpose-cleaner', 'Surface & multi-purpose cleaners', null, true, [20, 80], '2.jpg', $wide,
-                'Multi-surface cleaner for routine cleaning across floors, counters and fittings.',
-                'Versatile Multi Purpose Cleaner handles routine cleaning across floors, counters and fittings where a single product needs to do several jobs. Same size range as our All Purpose Cleaner, from 400ml through to 25L, so sites can standardise ordering across both lines.', '987495893'],
-            ['Versatile Bleach', 'versatile-bleach', 'Disinfectants & sanitisers', 'New', false, null, null,
-                [['1L', 32.20], ['2L', 48.30], ['5L', 67.62], ['20L', 297.85], ['25L', 338.10]],
-                'Household-strength bleach for disinfecting and stain removal.',
-                'Versatile Bleach is a household-strength bleach for disinfecting hard surfaces and tackling stains on whites, sold from 1L bottles up to 25L drums. As with any bleach, use in a ventilated area and never mix with other cleaning chemicals.', '987495901'],
-        ];
-
-        foreach ($products as $i => [$name, $slug, $cat, $badge, $conc, $dil, $img, $sizes, $short, $long, $wcId]) {
-            if ($this->db->table('products')->where('slug', $slug)->countAllResults()) {
+        $featured = ['lean-lit-bundle', 'l-carnitine-pen', 'micc-metabolic-support-pen', 'nova-b12-pen', 'l-carnitine-vial-10ml', 'nova-b12-vial-10ml', 'nova-b12-vial-5ml', 'l-carnitine-vial-50ml'];
+        $items    = json_decode((string) file_get_contents(__DIR__ . '/catalogue.json'), true, 512, JSON_THROW_ON_ERROR);
+        foreach ($items as $i => $p) {
+            if ($this->db->table('products')->where('slug', $p['slug'])->countAllResults()) {
                 continue;
             }
+            $supply = $p['category'] === 'Injection supplies';
             $this->db->table('products')->insert([
-                'category_id'         => $catIds[$cat],
-                'name'                => $name,
-                'slug'                => $slug,
-                'sku'                 => 'VP-' . str_pad((string) ($i + 1), 3, '0', STR_PAD_LEFT),
-                'short_description'   => $short,
-                'long_description'    => $long,
-                'usage_instructions'  => $conc ? $concentrateUse : 'Use as supplied. Follow the directions on the label.',
-                'safety_info'         => $slug === 'versatile-bleach'
-                    ? 'Contains sodium hypochlorite. Never mix with acids or ammonia-based products — toxic gas may be released. Use in a well-ventilated area and wear gloves. ' . $generalSafety
-                    : $generalSafety,
-                'badge'               => $badge,
-                'is_concentrate'      => $conc ? 1 : 0,
-                'dilution_min'        => $dil[0] ?? null,
-                'dilution_max'        => $dil[1] ?? null,
-                'image_path'          => $img ? 'https://versatileproducts.co.za/wp-content/uploads/2026/10/' . $img : null,
-                'is_active'           => 1,
-                'is_featured'         => $badge === 'Bestseller' ? 1 : 0,
+                'category_id'         => $catIds[$p['category']],
+                'name'                => $p['name'],
+                'slug'                => $p['slug'],
+                'sku'                 => 'WL-' . str_pad((string) ($i + 1), 3, '0', STR_PAD_LEFT),
+                'short_description'   => $p['short_description'],
+                'long_description'    => $p['description'],
+                'usage_instructions'  => $supply ? 'Follow the directions on the packaging.' : $injectable,
+                'safety_info'         => $safety,
+                'base_price'          => $p['regular_price'],
+                'sale_price'          => $p['sale_price'],
+                'stock_qty'           => null, // not tracked: the supplier does not publish stock levels
+                'image_path'          => $p['images'][0] ?? null,
+                'gallery'             => json_encode(array_slice($p['images'], 1), JSON_UNESCAPED_SLASHES),
+                'is_active'           => $p['live'] ? 1 : 0,
+                'is_featured'         => in_array($p['slug'], $featured, true) ? 1 : 0,
                 'low_stock_threshold' => 5,
-                'external_id'         => $wcId,
-                'created_at'          => date('Y-m-d H:i:s', strtotime('-' . (count($products) - $i) . ' days')),
+                'external_id'         => $p['external_id'],
+                'created_at'          => $now,
                 'updated_at'          => $now,
             ]);
-            $pid = (int) $this->db->insertID();
-            $this->db->table('product_variant_types')->insert(['product_id' => $pid, 'type' => 'size', 'sort_order' => 0]);
-            $vt = (int) $this->db->insertID();
-            foreach ($sizes as $j => [$label, $price]) {
-                $litres = Catalog::litresFromLabel($label);
-                $this->db->table('product_variant_options')->insert([
-                    'variant_type_id' => $vt,
-                    'label'           => $label,
-                    'price'           => $price,
-                    'sku'             => 'VP-' . str_pad((string) ($i + 1), 3, '0', STR_PAD_LEFT) . '-' . strtoupper(str_replace('.', '', $label)),
-                    'stock_qty'       => $litres >= 20 ? 40 : 150,
-                    'litres'          => $litres,
-                    'sort_order'      => $j,
-                ]);
-            }
         }
 
         // ---------------- shipping zones (placeholder rates — confirm with courier) ----------------
@@ -190,7 +156,7 @@ class StoreSeeder extends Seeder
             if (! $this->db->table('coupons')->where('code', $code)->countAllResults()) {
                 $this->db->table('coupons')->insert([
                     'code' => $code, 'description' => $desc, 'type' => $type, 'value' => $value, 'min_spend' => $min,
-                    'max_uses' => $max, 'per_customer_limit' => $per, 'used_count' => 0, 'is_active' => 1, 'created_at' => $now, 'updated_at' => $now,
+                    'max_uses' => $max, 'per_customer_limit' => $per, 'used_count' => 0, 'is_active' => 0, 'created_at' => $now, 'updated_at' => $now,
                 ]);
             }
         }
@@ -199,7 +165,7 @@ class StoreSeeder extends Seeder
         if (! $this->db->table('users')->where('role', 'admin')->countAllResults()) {
             self::$adminPassword = bin2hex(random_bytes(8));
             $this->db->table('users')->insert([
-                'role' => 'admin', 'first_name' => 'Store', 'last_name' => 'Admin', 'email' => 'admin@versatileproducts.co.za',
+                'role' => 'admin', 'first_name' => 'Store', 'last_name' => 'Admin', 'email' => 'admin@example.co.za',
                 'password_hash' => password_hash(self::$adminPassword, PASSWORD_DEFAULT), 'is_active' => 1,
                 'account_status' => 'none', 'created_at' => $now, 'updated_at' => $now,
             ]);

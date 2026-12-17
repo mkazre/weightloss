@@ -3,12 +3,11 @@
 namespace App\Controllers;
 
 use App\Libraries\Browsing;
-use App\Libraries\KitBuilder;
 use App\Libraries\Wishlist;
 use App\Models\StockNotificationModel;
 use CodeIgniter\Exceptions\PageNotFoundException;
 
-/** Versatile feature pages: quick order, kit builder, dilution calculator, SDS library, compare, wishlist. */
+/** Feature pages: quick order, product leaflets, compare, wishlist. */
 class ToolsController extends BaseController
 {
     public function quickOrder()
@@ -21,60 +20,12 @@ class ToolsController extends BaseController
         ]);
     }
 
-    public function kitBuilder()
-    {
-        $facility = (string) $this->request->getGet('facility');
-        $people   = (int) ($this->request->getGet('people') ?: 25);
-        $lines    = $facility ? KitBuilder::build($facility, $people) : [];
-        return $this->page('tools/kit_builder', [
-            'facilities' => KitBuilder::facilities(),
-            'facility'   => $facility,
-            'people'     => $people,
-            'lines'      => $lines,
-            'total'      => array_sum(array_column($lines, 'line_total')),
-            'meta_title' => 'Facility kit builder | ' . setting('store_name'),
-        ]);
-    }
-
-    public function kitAdd()
-    {
-        $lines = KitBuilder::build((string) $this->request->getPost('facility'), (int) $this->request->getPost('people'));
-        $added = 0;
-        foreach ($lines as $l) {
-            [$ok] = $this->cart->add((int) $l['product']['id'], $l['option_ids'], $l['qty']);
-            $added += $ok ? 1 : 0;
-        }
-        return redirect()->to('cart')->with($added ? 'success' : 'error', $added ? "Your facility kit ($added products) has been added to the cart. Adjust quantities as needed." : 'Could not add the kit.');
-    }
-
-    public function dilution()
-    {
-        $products = array_values(array_filter($this->catalog->search(['concentrate' => 1], 1, 200)['items'], static fn ($p) => $p['dilution_min']));
-        return $this->page('tools/dilution', [
-            'products'   => $products,
-            'selected'   => (int) $this->request->getGet('product'),
-            'meta_title' => 'Dilution & cost-per-litre calculator | ' . setting('store_name'),
-        ]);
-    }
-
-    public function sds()
-    {
-        $q = trim((string) $this->request->getGet('q'));
-        $f = $q ? ['q' => $q] : [];
-        $products = $this->catalog->search($f + ['sort' => 'name'], 1, 500)['items'];
-        return $this->page('tools/sds', [
-            'products'   => $products,
-            'q'          => $q,
-            'meta_title' => 'Safety Data Sheets (SDS) library | ' . setting('store_name'),
-        ]);
-    }
-
-    public function sdsDownload(int $id)
+    public function leaflet(int $id)
     {
         $p = $this->catalog->find($id);
         if (! $p || ! $p['sds_file_path']) {
-            return redirect()->to('contact?topic=' . urlencode('Product / SDS question'))
-                ->with('info', 'The SDS for this product is available on request — send us a message and we will email it to you.');
+            return redirect()->to('contact?topic=' . urlencode('Product question'))
+                ->with('info', 'The product leaflet is available on request — send us a message and we will email it to you.');
         }
         if (preg_match('#^https?://#', $p['sds_file_path'])) {
             return redirect()->to($p['sds_file_path']);
@@ -83,7 +34,7 @@ class ToolsController extends BaseController
         if (! is_file($file)) {
             throw PageNotFoundException::forPageNotFound();
         }
-        return $this->response->download($file, null)->setFileName(url_title($p['name'], '-', true) . '-SDS.pdf');
+        return $this->response->download($file, null)->setFileName(url_title($p['name'], '-', true) . '-leaflet.pdf');
     }
 
     public function compare()

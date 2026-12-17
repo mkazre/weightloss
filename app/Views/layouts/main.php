@@ -17,7 +17,7 @@ $seg       = service('uri')->getSegment(1);
   <meta name="base-url" content="<?= base_url() ?>">
   <meta name="csrf-name" content="<?= csrf_token() ?>">
   <meta name="csrf-hash" content="<?= csrf_hash() ?>">
-  <meta name="theme-color" content="#1B4D3E">
+  <meta name="theme-color" content="#0B4EA2">
   <link rel="canonical" href="<?= esc(current_url(), 'attr') ?>">
   <meta property="og:site_name" content="<?= esc(setting('store_name'), 'attr') ?>">
   <meta property="og:title" content="<?= esc($meta_title ?? setting('store_name'), 'attr') ?>">
@@ -47,13 +47,13 @@ $seg       = service('uri')->getSegment(1);
     <button class="hdr-btn menu-toggle" data-open-drawer="nav-drawer" aria-label="Open menu"><?= icon('menu', 24) ?></button>
     <a href="<?= site_url('/') ?>" class="brand" aria-label="<?= esc(setting('store_name'), 'attr') ?> home">
       <img src="<?= base_url('assets/img/logo.png') ?>" alt="<?= esc(setting('store_name'), 'attr') ?>" width="92" height="52">
-      <span class="brand-word">VERSATILE <span>PRODUCTS</span></span>
+      <span class="brand-word"><?= esc(setting('store_name')) ?></span>
     </a>
     <div class="header-search" role="search">
       <form action="<?= site_url('shop') ?>" method="get" autocomplete="off">
         <?= icon('search', 18, 'icon-search') ?>
         <label for="site-search" class="sr-only">Search products</label>
-        <input id="site-search" class="input" type="search" name="q" value="<?= esc(service('request')->getGet('q') ?? '', 'attr') ?>" placeholder="Search cleaners, degreasers, sizes…" aria-autocomplete="list" aria-controls="suggest">
+        <input id="site-search" class="input" type="search" name="q" value="<?= esc(service('request')->getGet('q') ?? '', 'attr') ?>" placeholder="Search L-Carnitine, MICC, B12…" aria-autocomplete="list" aria-controls="suggest">
       </form>
       <div class="suggest" id="suggest" role="listbox"></div>
     </div>
@@ -88,21 +88,18 @@ $seg       = service('uri')->getSegment(1);
             <?php endforeach ?>
             <div class="mega-foot">
               <a href="<?= site_url('shop') ?>" class="link-arrow" style="padding:0">Browse full catalogue <?= icon('arrow-right', 14) ?></a>
-              <a href="<?= site_url('shop?concentrate=1') ?>" class="pill" style="padding:4px 10px">Concentrates only</a>
             </div>
           </div>
         </li>
-        <li><a href="<?= site_url('quick-order') ?>" class="<?= $seg === 'quick-order' ? 'is-active' : '' ?>">Bulk order</a></li>
+        <li><a href="<?= site_url('quick-order') ?>" class="<?= $seg === 'quick-order' ? 'is-active' : '' ?>">Quick order</a></li>
         <?php if ((int) setting('bundle_enabled', 1)): ?><li><a href="<?= site_url('build-a-bundle') ?>" class="<?= $seg === 'build-a-bundle' ? 'is-active' : '' ?>">Build a bundle <span class="nav-new">NEW</span></a></li><?php endif ?>
         <li class="has-mega">
-          <a href="<?= site_url('kit-builder') ?>" class="<?= in_array($seg, ['kit-builder', 'tools', 'sds', 'compare'], true) ? 'is-active' : '' ?>">Business tools <?= icon('chevron-down', 14) ?></a>
+          <a href="<?= site_url('safe-use') ?>" class="<?= in_array($seg, ['safe-use', 'faq', 'compare', 'quote'], true) ? 'is-active' : '' ?>">Help &amp; tools <?= icon('chevron-down', 14) ?></a>
           <div class="mega" style="width:520px">
-            <a href="<?= site_url('kit-builder') ?>"><span class="ic"><?= icon('sparkles', 20) ?></span><div><strong>Facility kit builder</strong><span>A monthly kit for your site type &amp; headcount</span></div></a>
-            <a href="<?= site_url('tools/dilution-calculator') ?>"><span class="ic"><?= icon('calculator', 20) ?></span><div><strong>Dilution calculator</strong><span>True cost per litre of concentrates</span></div></a>
-            <a href="<?= site_url('sds') ?>"><span class="ic"><?= icon('file', 20) ?></span><div><strong>SDS library</strong><span>Safety Data Sheets for compliance</span></div></a>
-            <a href="<?= site_url('compare') ?>"><span class="ic"><?= icon('compare', 20) ?></span><div><strong>Compare products</strong><span>Side by side, incl. cost per litre</span></div></a>
-            <a href="<?= site_url('quote') ?>"><span class="ic"><?= icon('clipboard', 20) ?></span><div><strong>Request a quote</strong><span>For tenders &amp; large volumes</span></div></a>
-            <a href="<?= site_url('account/register') ?>"><span class="ic"><?= icon('credit-card', 20) ?></span><div><strong>Business account</strong><span>30-day terms &amp; saved lists</span></div></a>
+            <a href="<?= site_url('safe-use') ?>"><span class="ic"><?= icon('shield', 20) ?></span><div><strong>Safe use &amp; storage</strong><span>Handling pens, vials and needles</span></div></a>
+            <a href="<?= site_url('faq') ?>"><span class="ic"><?= icon('info', 20) ?></span><div><strong>FAQ</strong><span>Orders, delivery and products</span></div></a>
+            <a href="<?= site_url('compare') ?>"><span class="ic"><?= icon('compare', 20) ?></span><div><strong>Compare products</strong><span>Side by side, before you choose</span></div></a>
+            <a href="<?= site_url('quote') ?>"><span class="ic"><?= icon('clipboard', 20) ?></span><div><strong>Request a quote</strong><span>For larger orders</span></div></a>
           </div>
         </li>
         <li><a href="<?= site_url('about') ?>" class="<?= $seg === 'about' ? 'is-active' : '' ?>">About</a></li>
@@ -125,13 +122,13 @@ $seg       = service('uri')->getSegment(1);
 <section class="newsletter">
   <div class="container">
     <div>
-      <h3>Bulk-buy specials, straight to your inbox</h3>
-      <p>Monthly product news, dosing tips and account-holder pricing. No spam — unsubscribe any time.</p>
+      <h3>News and offers, straight to your inbox</h3>
+      <p>New products and price changes. Unsubscribe any time.</p>
     </div>
     <form action="<?= site_url('newsletter') ?>" method="post" data-ajax="reset">
       <?= csrf_field() ?>
       <label for="nl-email" class="sr-only">Email address</label>
-      <input id="nl-email" class="input" type="email" name="email" placeholder="you@company.co.za" required>
+      <input id="nl-email" class="input" type="email" name="email" placeholder="you@example.co.za" required>
       <button class="btn btn-primary" type="submit">Subscribe</button>
     </form>
   </div>
@@ -153,21 +150,20 @@ $seg       = service('uri')->getSegment(1);
         </ul>
       </div>
       <div>
-        <h4>Business tools</h4>
+        <h4>Your account</h4>
         <ul>
-          <li><a href="<?= site_url('quick-order') ?>">Bulk order pad</a></li>
-          <li><a href="<?= site_url('build-a-bundle') ?>">Build a bundle</a></li>
-          <li><a href="<?= site_url('kit-builder') ?>">Facility kit builder</a></li>
-          <li><a href="<?= site_url('tools/dilution-calculator') ?>">Dilution calculator</a></li>
-          <li><a href="<?= site_url('sds') ?>">SDS library</a></li>
+          <li><a href="<?= site_url('quick-order') ?>">Quick order pad</a></li>
+          <?php if ((int) setting('bundle_enabled', 1)): ?><li><a href="<?= site_url('build-a-bundle') ?>">Build a bundle</a></li><?php endif ?>
+          <li><a href="<?= site_url('compare') ?>">Compare products</a></li>
           <li><a href="<?= site_url('quote') ?>">Request a quote</a></li>
-          <li><a href="<?= site_url('account/register') ?>">Open a business account</a></li>
+          <li><a href="<?= site_url('account/register') ?>">Create an account</a></li>
         </ul>
       </div>
       <div>
         <h4>Help</h4>
         <ul>
           <li><a href="<?= site_url('track') ?>">Track your order</a></li>
+          <li><a href="<?= site_url('safe-use') ?>">Safe use &amp; storage</a></li>
           <li><a href="<?= site_url('shipping-returns') ?>">Delivery &amp; returns</a></li>
           <li><a href="<?= site_url('faq') ?>">FAQ</a></li>
           <li><a href="<?= site_url('about') ?>">About us</a></li>
@@ -184,9 +180,10 @@ $seg       = service('uri')->getSegment(1);
         </ul>
       </div>
     </div>
+    <p class="footer-note">Products on this site are not medicines and are not intended to diagnose, treat, cure or prevent any disease. Product statements have not been evaluated by SAHPRA. For adults 18 and over. Speak to a healthcare professional before use.</p>
     <div class="footer-bottom">
       <div>&copy; <?= date('Y') ?> <?= esc(setting('store_name')) ?>. All rights reserved. · <a href="<?= site_url('terms') ?>">Terms</a> · <a href="<?= site_url('privacy') ?>">Privacy (POPIA)</a></div>
-      <div class="pay-logos" aria-label="Accepted payments"><span>VISA</span><span>MASTERCARD</span><span>INSTANT EFT</span><span>PAYFAST</span><span>ON ACCOUNT</span></div>
+      <div class="pay-logos" aria-label="Accepted payments"><span>VISA</span><span>MASTERCARD</span><span>INSTANT EFT</span><span>PAYFAST</span></div>
     </div>
   </div>
 </footer>
@@ -214,11 +211,9 @@ $seg       = service('uri')->getSegment(1);
     <div class="sub">
       <?php foreach ($cats as $c): ?><a href="<?= site_url('shop/category/' . $c['slug']) ?>"><?= esc($c['name']) ?></a><?php endforeach ?>
     </div>
-    <a href="<?= site_url('quick-order') ?>"><?= icon('list', 18) ?> Bulk order</a>
-    <a href="<?= site_url('build-a-bundle') ?>"><?= icon('box', 18) ?> Build a bundle</a>
-    <a href="<?= site_url('kit-builder') ?>"><?= icon('box', 18) ?> Kit builder</a>
-    <a href="<?= site_url('tools/dilution-calculator') ?>"><?= icon('calculator', 18) ?> Dilution calculator</a>
-    <a href="<?= site_url('sds') ?>"><?= icon('file', 18) ?> SDS library</a>
+    <a href="<?= site_url('quick-order') ?>"><?= icon('list', 18) ?> Quick order</a>
+    <?php if ((int) setting('bundle_enabled', 1)): ?><a href="<?= site_url('build-a-bundle') ?>"><?= icon('box', 18) ?> Build a bundle</a><?php endif ?>
+    <a href="<?= site_url('safe-use') ?>"><?= icon('shield', 18) ?> Safe use &amp; storage</a>
     <a href="<?= site_url('compare') ?>"><?= icon('compare', 18) ?> Compare</a>
     <a href="<?= site_url('track') ?>"><?= icon('truck', 18) ?> Track order</a>
     <a href="<?= site_url('quote') ?>"><?= icon('clipboard', 18) ?> Request a quote</a>

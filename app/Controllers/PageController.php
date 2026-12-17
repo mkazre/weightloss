@@ -6,15 +6,17 @@ class PageController extends BaseController
 {
     public function about()
     {
-        return $this->page('pages/about', [
-            'meta_title' => 'About us | ' . setting('store_name'),
-            'product_count' => db_connect()->table('products')->where('is_active', 1)->countAllResults(),
-        ]);
+        return $this->page('pages/about', ['meta_title' => 'About us | ' . setting('store_name')]);
     }
 
     public function faq()
     {
         return $this->page('pages/faq', ['meta_title' => 'Frequently asked questions | ' . setting('store_name')]);
+    }
+
+    public function safeUse()
+    {
+        return $this->page('pages/safe_use', ['meta_title' => 'Safe use & storage | ' . setting('store_name')]);
     }
 
     public function terms()

@@ -23,7 +23,7 @@
         <div class="field"><label for="r-pw2">Confirm password <span class="req">*</span></label><input id="r-pw2" class="input" type="password" name="password_confirm" required autocomplete="new-password"></div>
       </div>
       <label class="check"><input type="checkbox" name="apply_account" value="1" <?= old('apply_account') ? 'checked' : '' ?>> Apply for a 30-day business account (pay on invoice)</label>
-      <label class="check"><input type="checkbox" name="marketing" value="1" <?= old('marketing') ? 'checked' : '' ?>> Email me product news and bulk-buy specials</label>
+      <label class="check"><input type="checkbox" name="marketing" value="1" <?= old('marketing') ? 'checked' : '' ?>> Email me product news and offers</label>
       <button class="btn btn-primary btn-lg btn-block" type="submit">Create account</button>
       <p class="xs muted mt-2">By creating an account you agree to our <a href="<?= site_url('terms') ?>">terms</a> and <a href="<?= site_url('privacy') ?>">privacy policy</a>.</p>
     </form>
@@ -34,8 +34,8 @@
     <ul>
       <li><?= icon('percent', 18) ?> Automatic volume pricing on every order</li>
       <li><?= icon('credit-card', 18) ?> 30-day terms with credit limit for approved accounts</li>
-      <li><?= icon('list', 18) ?> Saved order lists per site</li>
-      <li><?= icon('file', 18) ?> SDS and VAT invoices in one place</li>
+      <li><?= icon('list', 18) ?> Saved order lists</li>
+      <li><?= icon('file', 18) ?> Invoices in one place</li>
     </ul>
   </div>
 </div>

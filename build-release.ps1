@@ -2,19 +2,19 @@
 #
 #   powershell -ExecutionPolicy Bypass -File build-release.ps1
 #
-# Output: release\versatile-release-<date>.zip containing
-#   versatile\      -> the application (app, vendor, writable skeleton) — NOT web-accessible
-#   public_html\    -> the public web files (index.php points at ..\versatile)
+# Output: release\weightloss-release-<date>.zip containing
+#   weightloss\      -> the application (app, vendor, writable skeleton) — NOT web-accessible
+#   public_html\    -> the public web files (index.php points at ..\weightloss)
 # Upload the zip to /domains/<your-domain>/ and extract it there.
 # Never contains: .env, the local SQLite database, logs, sessions, uploaded photos, tests.
 
 $ErrorActionPreference = 'Stop'
 $root  = $PSScriptRoot
 $stamp = Get-Date -Format 'yyyy-MM-dd-HHmm'
-$stage = Join-Path $env:TEMP "versatile-build-$stamp"
-$app   = Join-Path $stage 'versatile'
+$stage = Join-Path $env:TEMP "weightloss-build-$stamp"
+$app   = Join-Path $stage 'weightloss'
 $web   = Join-Path $stage 'public_html'
-$out   = Join-Path $root "release\versatile-release-$stamp.zip"
+$out   = Join-Path $root "release\weightloss-release-$stamp.zip"
 
 Write-Host "Staging in $stage"
 New-Item -ItemType Directory -Force $app, $web, (Join-Path $root 'release') | Out-Null
@@ -56,16 +56,16 @@ foreach ($d in 'products', 'sds') {
     Copy-Item (Join-Path $root "public\uploads\$d\index.html") $p -Force
 }
 
-# index.php: the app lives one level up in ..\versatile
+# index.php: the app lives one level up in ..\weightloss
 $idx = Join-Path $web 'index.php'
 $src = [IO.File]::ReadAllText($idx)
 if ($src -notmatch "FCPATH \. '\.\./app/Config/Paths\.php'") { throw 'Unexpected public/index.php — path patch not applied' }
-[IO.File]::WriteAllText($idx, $src.Replace("FCPATH . '../app/Config/Paths.php'", "FCPATH . '../versatile/app/Config/Paths.php'"), $noBom)
+[IO.File]::WriteAllText($idx, $src.Replace("FCPATH . '../app/Config/Paths.php'", "FCPATH . '../weightloss/app/Config/Paths.php'"), $noBom)
 
 # 6. Zip (Windows tar writes standard zip with forward slashes, keeps .htaccess)
 # (built in TEMP first: OneDrive can flag project folders read-only for tar)
 $tmpZip = "$stage.zip"
-& "$env:WINDIR\System32\tar.exe" -a -c -f $tmpZip -C $stage versatile public_html
+& "$env:WINDIR\System32\tar.exe" -a -c -f $tmpZip -C $stage weightloss public_html
 if ($LASTEXITCODE -ne 0) { throw 'zip failed' }
 
 Copy-Item $tmpZip $out -Force

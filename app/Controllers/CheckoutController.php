@@ -57,7 +57,7 @@ class CheckoutController extends BaseController
             return redirect()->to('cart');
         }
         $methods  = array_keys($this->enabledMethods());
-        $delivery = $this->request->getPost('delivery_method') === 'collect' ? 'collect' : 'delivery';
+        $delivery = $this->request->getPost('delivery_method') === 'collect' && setting('collect_address') ? 'collect' : 'delivery';
         $rules = [
             'email'          => 'required|valid_email|max_length[150]',
             'first_name'     => 'required|max_length[80]',

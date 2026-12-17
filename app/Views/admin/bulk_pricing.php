@@ -38,7 +38,7 @@
       <div class="panel-h"><h3><?= icon('box', 16) ?> Customer bundle builder</h3><a class="small" target="_blank" href="<?= site_url('build-a-bundle') ?>">View page →</a></div>
       <div class="panel-b">
         <label class="switch">Bundle builder enabled <input type="checkbox" name="bundle_enabled" value="1" <?= setting('bundle_enabled', 1) ? 'checked' : '' ?>></label>
-        <div class="field mt-2"><label>Page headline</label><input class="input" name="bundle_headline" value="<?= esc(setting('bundle_headline', 'Build your own cleaning package'), 'attr') ?>"></div>
+        <div class="field mt-2"><label>Page headline</label><input class="input" name="bundle_headline" value="<?= esc(setting('bundle_headline', 'Build your own wellness bundle'), 'attr') ?>"></div>
         <p class="small muted mb-1">Discount by number of <strong>different products</strong> in the bundle:</p>
         <table class="var-table" data-rows="bundle_tiers">
           <thead><tr><th>Different products</th><th>% off bundle</th><th></th></tr></thead>

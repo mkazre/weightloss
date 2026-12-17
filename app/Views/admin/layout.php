@@ -35,7 +35,7 @@ if (\App\Libraries\Auth::isAdmin()) {
 <body class="admin">
 <div class="adm">
   <aside class="adm-side" id="adm-side">
-    <a href="<?= site_url('admin') ?>" class="adm-brand"><img src="<?= base_url('assets/img/logo.png') ?>" alt=""><div><strong>Versatile</strong><small>Commerce admin</small></div></a>
+    <a href="<?= site_url('admin') ?>" class="adm-brand"><img src="<?= base_url('assets/img/logo.png') ?>" alt=""><div><strong><?= esc(setting('store_name')) ?></strong><small>Commerce admin</small></div></a>
     <nav class="adm-nav">
       <?php foreach ($nav as $grp => $items): ?>
         <div class="grp"><?= $grp ?></div>

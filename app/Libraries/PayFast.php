@@ -53,7 +53,7 @@ class PayFast
             'email_address' => $order['email'],
             'm_payment_id'  => $order['order_number'],
             'amount'        => number_format((float) $order['grand_total'], 2, '.', ''),
-            'item_name'     => mb_substr(setting('store_name', 'Versatile Products') . ' order ' . $order['order_number'], 0, 100),
+            'item_name'     => mb_substr(setting('store_name', 'Weightloss Store') . ' order ' . $order['order_number'], 0, 100),
         ];
         $data = array_filter($data, static fn ($v) => $v !== '' && $v !== null);
         $data['signature'] = $this->signature($data, $pass);

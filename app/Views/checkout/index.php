@@ -49,7 +49,7 @@ $descs = [
           <h3><span class="n">2</span> Delivery</h3>
           <div class="seg" role="radiogroup" aria-label="Delivery method">
             <label><input type="radio" name="delivery_method" value="delivery" <?= $v('delivery_method', $sum['delivery_method']) !== 'collect' ? 'checked' : '' ?>><?= icon('truck', 16) ?> Courier delivery</label>
-            <label><input type="radio" name="delivery_method" value="collect" <?= $v('delivery_method', $sum['delivery_method']) === 'collect' ? 'checked' : '' ?>><?= icon('building', 16) ?> Collect (free)</label>
+            <?php if (setting('collect_address')): ?><label><input type="radio" name="delivery_method" value="collect" <?= $v('delivery_method', $sum['delivery_method']) === 'collect' ? 'checked' : '' ?>><?= icon('building', 16) ?> Collect (free)</label><?php endif ?>
           </div>
           <div id="ship-fields">
             <?php if ($addresses): ?>

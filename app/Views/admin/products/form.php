@@ -125,14 +125,6 @@ $typeInfo = ['size' => ['Sizes', 'Price-setting option, e.g. 1L, 5L, 25L.'], 'pa
         <div class="field mb-0"><label>Badge</label><select class="select" name="badge"><?php foreach (['' => 'None', 'Bestseller' => 'Bestseller', 'New' => 'New', 'Eco' => 'Eco', 'Limited' => 'Limited'] as $k => $l): ?><option value="<?= $k ?>" <?= $v('badge') === $k ? 'selected' : '' ?>><?= $l ?></option><?php endforeach ?></select></div>
       </div></div>
 
-      <div class="panel"><div class="panel-h"><h3>Concentrate &amp; dilution</h3></div><div class="panel-b">
-        <label class="switch">This is a concentrate <input type="checkbox" name="is_concentrate" value="1" <?= $v('is_concentrate') ? 'checked' : '' ?>></label>
-        <div class="form-row mt-2">
-          <div class="field mb-0"><label>Strongest 1:</label><input class="input" name="dilution_min" value="<?= esc((string) $v('dilution_min'), 'attr') ?>" placeholder="10"></div>
-          <div class="field mb-0"><label>Weakest 1:</label><input class="input" name="dilution_max" value="<?= esc((string) $v('dilution_max'), 'attr') ?>" placeholder="100"></div>
-        </div>
-        <p class="hint mt-1">Powers the dilution calculator &amp; cost-per-litre widgets.</p>
-      </div></div>
 
       <div class="panel"><div class="panel-h"><h3>Images</h3></div><div class="panel-b">
         <div class="img-drop">
@@ -145,8 +137,8 @@ $typeInfo = ['size' => ['Sizes', 'Price-setting option, e.g. 1L, 5L, 25L.'], 'pa
         <?php if (! empty($p['gallery_arr'])): ?><div class="gal"><?php foreach ($p['gallery_arr'] as $g): ?><label title="Tick to remove"><?= product_img($g, '') ?><input type="checkbox" name="remove_gallery[]" value="<?= esc($g, 'attr') ?>"></label><?php endforeach ?></div><p class="hint">Tick an image to remove it.</p><?php endif ?>
       </div></div>
 
-      <div class="panel"><div class="panel-h"><h3>Safety Data Sheet</h3></div><div class="panel-b">
-        <?php if (! empty($p['sds_file_path'])): ?><p class="small"><a target="_blank" href="<?= media_url($p['sds_file_path']) ?>"><?= icon('file', 15) ?> Current SDS (PDF)</a></p><label class="check"><input type="checkbox" name="remove_sds" value="1"> Remove SDS</label><?php else: ?><p class="small muted">No SDS uploaded — customers can request one.</p><?php endif ?>
+      <div class="panel"><div class="panel-h"><h3>Product leaflet (PDF)</h3></div><div class="panel-b">
+        <?php if (! empty($p['sds_file_path'])): ?><p class="small"><a target="_blank" href="<?= media_url($p['sds_file_path']) ?>"><?= icon('file', 15) ?> Current leaflet (PDF)</a></p><label class="check"><input type="checkbox" name="remove_sds" value="1"> Remove SDS</label><?php else: ?><p class="small muted">No SDS uploaded — customers can request one.</p><?php endif ?>
         <input type="file" name="sds" accept="application/pdf" class="small">
         <div class="field mt-2"><label>Low-stock alert at</label><input class="input input-sm" name="low_stock_threshold" value="<?= esc((string) $v('low_stock_threshold', 5), 'attr') ?>" style="width:100px"></div>
       </div></div>

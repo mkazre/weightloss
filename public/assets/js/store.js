@@ -1,4 +1,4 @@
-/* Versatile Products — storefront behaviour (progressive enhancement; every form also works without JS). */
+/* Weightloss store — storefront behaviour (progressive enhancement; every form also works without JS). */
 (function () {
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);
@@ -193,26 +193,11 @@
       addBtn.disabled = !j.in_stock;
       $$('[data-buy]').forEach((b) => b.disabled = !j.in_stock);
       if (oosBox) { oosBox.hidden = j.in_stock; oosOpt && (oosOpt.value = j.option_id || ''); }
-      litres = j.litres || 0; unitRaw = j.unit_raw; dilution();
+      litres = j.litres || 0; unitRaw = j.unit_raw;
       const sp = $('#sticky-price'); sp && (sp.textContent = j.unit);
     }
     pdp.addEventListener('change', (e) => { if (e.target.matches('input[name="options[]"], input[name=qty]')) refresh(); });
 
-    // dilution widget
-    const dr = $('#dil-ratio');
-    function dilution() {
-      if (!dr) return;
-      const ratio = parseInt(dr.value, 10);
-      $('#dil-ratio-v').textContent = '1:' + ratio;
-      const made = litres * (ratio + 1);
-      $('#dil-made').textContent = litres ? (made >= 100 ? Math.round(made) : made.toFixed(1)) + ' L' : '—';
-      $('#dil-cpl').textContent = litres && unitRaw ? 'R' + (unitRaw / made).toFixed(2) : '—';
-      const bucket = parseFloat($('#dil-bucket').value || '5');
-      $('#dil-dose').textContent = Math.round((bucket * 1000) / (ratio + 1)) + ' ml';
-    }
-    dr && dr.addEventListener('input', dilution);
-    $('#dil-bucket') && $('#dil-bucket').addEventListener('change', dilution);
-    dilution();
 
     // gallery
     const main = $('.gallery-main');

@@ -5,7 +5,7 @@ namespace App\Database\Migrations;
 use CodeIgniter\Database\Migration;
 
 /**
- * Full Versatile Products store schema.
+ * Full store schema.
  * Written with Forge only (no vendor-specific SQL) so it runs on MySQL in
  * production and SQLite for local development.
  */
