@@ -1,6 +1,6 @@
-# Weightloss store (branch `weighloss`)
+# Weightloss store
 
-CodeIgniter 4.7 / PHP 8.2 online store, forked from the Versatile Products store on `main`.
+CodeIgniter 4.7 / PHP 8.2 online store, originally based on the Versatile Products store (separate repo: mkazre/versatile).
 White, blue and red theme. Products are supplied by NovaNAD+ (novanad.co.za).
 
 ## Run locally
